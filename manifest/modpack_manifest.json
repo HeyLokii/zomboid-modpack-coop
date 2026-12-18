@@ -1,9 +1,10 @@
 {
   "schema": 1,
   "modpack": "ModpackCoop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "game_build": "42.23.0",
   "steam_collection_id": "3858263270",
+  "server_name": "modpack_coop2",
   "generated": "2026-12-18",
   "mods": [
     {

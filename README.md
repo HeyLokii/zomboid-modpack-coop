@@ -60,7 +60,7 @@ O PC do HeyLoki já está configurado. Os passos acima são para o **Lucas**.
 ### Quem hospeda (HeyLoki)
 
 1. Launcher → **4) Configurar como Host**. Só precisa uma vez, ou depois de receber o mundo do outro.
-2. Abra o Project Zomboid → **HOSPEDAR** → servidor **`modpack_coop`** → **COMEÇAR**.
+2. Abra o Project Zomboid → **HOSPEDAR** → servidor **`modpack_coop2`** → **COMEÇAR**. (v1.1.0: mundo novo; o antigo `modpack_coop` continua salvo.)
 3. Espere. Hospedando, leva **~7 min** do clique até o personagem aparecer: checksum → carregar mundo → informação do servidor → entrar no jogo → tela preta do Viewpoint. Não feche achando que travou.
 4. Com o personagem no mundo, chame o Lucas: **Shift+Tab → Amigos → Lucas → Convidar para o jogo**.
 
@@ -81,11 +81,11 @@ O PC do HeyLoki já está configurado. Os passos acima são para o **Lucas**.
 Use quando o Lucas for hospedar o mesmo mundo. **Nunca** hospedem o mesmo mundo nos dois PCs em dias diferentes sem passar o backup: seriam duas versões do mundo que não se juntam depois.
 
 1. **Quem tem o mundo** fecha o jogo → launcher → **7) Exportar backup** → responde **S** (passar o host).
-   - Gera `_backups\mundo_modpack_coop_gN_<PC>_<data>.zip` (hoje ~3 MB; cresce com o tempo de jogo).
+   - Gera `_backups\mundo_modpack_coop2_gN_<PC>_<data>.zip` (hoje ~3 MB; cresce com o tempo de jogo).
    - Marca o mundo deste PC como *entregue*. Se tentar hospedar aqui sem receber de volta, o launcher avisa e pede para digitar **ASSUMIR**.
 2. Envie o `.zip` para o outro (Discord, Google Drive etc.).
 3. **Quem recebe** fecha o jogo → launcher → **8) Importar backup** → arrasta o `.zip` para a janela → digita **SIM**.
-   - Se já houver um mundo `modpack_coop` nesse PC, ele é guardado antes em `_backups\antes_de_importar_<data>.zip`. Nada é apagado sem backup.
+   - Se já houver um mundo `modpack_coop2` nesse PC, ele é guardado antes em `_backups\antes_de_importar_<data>.zip`. Nada é apagado sem backup.
 4. Quem recebeu: **4) Configurar como Host** e hospeda normalmente.
 
 > O launcher mantém a configuração de servidor do mundo recebido; não a troca pela do modelo. Isso preserva o `ResetID`, que mantém os personagens.
@@ -116,7 +116,7 @@ Se algo falhar, rode **6) Diagnosticar** no PC de quem teve o problema e guarde 
 | 1 | Instalar / Atualizar | Abre na Steam a coleção (se faltar item); instala o ZombieBuddy | não |
 | 2 | Verificar | Steam, jogo, 104 itens, 117 mods pelo ID, lista de mods ativa, ZombieBuddy, memória | não |
 | 3 | Configurar como Jogador | Escreve `mods\default.txt` com os 117 mods em ordem; corrige teclas do Gunworks | sim |
-| 4 | Configurar como Host | O mesmo do 3, mais a configuração do servidor (mundo novo) e a memória do servidor (4 GB se o PC tem ≥ 16 GB, senão 3 GB); marca o mundo como hospedado aqui | sim |
+| 4 | Configurar como Host | O mesmo do 3, mais a configuração do servidor (mundo novo) e a memória do servidor (6 GB se o PC tem ≥ 20 GB, 4 GB se ≥ 16 GB, senão 3 GB). Só copia o modelo se o mundo ainda não existe; num mundo já criado, a configuração dele é mantida; marca o mundo como hospedado aqui | sim |
 | 5 | Preset gráfico | Desempenho / Equilibrado / Qualidade | sim |
 | 6 | Diagnosticar | Gera `diagnostico_<PC>_<data>.txt` com hardware, verificação e erros do log | não |
 | 7 | Exportar backup | `.zip` do mundo; opcionalmente passa o host | sim |

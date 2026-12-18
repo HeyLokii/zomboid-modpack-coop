@@ -20,8 +20,8 @@ Contexto para quem (pessoa ou IA) for mexer neste modpack. Documentação de uso
 | Pasta do usuário do jogo | `%USERPROFILE%\Zomboid` |
 | Jogo | `C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid` |
 | Mods da Workshop | `...\steamapps\workshop\content\108600\<id>\mods\<pasta>\` (B42: `42\` ou `common\` + `mod.info`) |
-| Config do servidor | `Zomboid\Server\modpack_coop.ini`, `_SandboxVars.lua`, `_spawnregions.lua`, `_spawnpoints.lua` |
-| Mundo | `Zomboid\Saves\Multiplayer\modpack_coop` (+ `modpack_coop_player`), `Zomboid\db\modpack_coop.db` |
+| Config do servidor | `Zomboid\Server\<server_name>.ini`, `_SandboxVars.lua`, `_spawnregions.lua`, `_spawnpoints.lua` (`server_name` no manifesto; v1.1.0 = `modpack_coop2`). Modelos: `host_templates/modpack_coop*` |
+| Mundo | `Zomboid\Saves\Multiplayer\<server_name>` (+ `_player`), `Zomboid\db\<server_name>.db`. O mundo antigo `modpack_coop` (v1.0.0) fica guardado; não apagar |
 | Mundo de referência (não mexer) | `Zomboid\Saves\Multiplayer\teste_mp`, `Zomboid\Server\teste_mp.ini` |
 | Hospedar (nome, memória) | `Zomboid\Lua\host.ini` |
 | Lista de mods do cliente | `Zomboid\mods\default.txt` (o ZombieBuddy lê daqui quais mods Java carregar) |
@@ -56,7 +56,7 @@ O `Mods=`/`WorkshopItems=` de `host_templates/modpack_coop.ini`, o `MOD_LIST.md`
   2. Fixe `$Root`.
   3. Rode com `Invoke-Expression`.
   4. Troque `$Zomboid`/`$BackupDir` por uma pasta falsa. Para respostas automáticas, defina uma função `Read-Host`; uma função tem precedência sobre o cmdlet.
-- Trava de host: `Saves\Multiplayer\modpack_coop\modpack_host.json` (`holder`, `generation`, `note`).
+- Trava de host: `Saves\Multiplayer\<server_name>\modpack_host.json` (`holder`, `generation`, `note`).
 - Teclas do Gunworks: `$KeyFixes` / `Set-ModKeybinds`. Só troca se a tecla ainda estiver no padrão do mod e só faz backup quando altera algo.
 
 ## Versionamento (git)

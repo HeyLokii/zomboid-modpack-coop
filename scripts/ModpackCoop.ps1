@@ -5,7 +5,8 @@ param([string]$Action = '')
 $ErrorActionPreference = 'Stop'
 $Root      = Split-Path -Parent $PSScriptRoot
 $Manifest  = Get-Content -LiteralPath (Join-Path $Root 'manifest\modpack_manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-$World     = 'modpack_coop'
+# Nome do servidor/mundo vem do manifesto (v1.1.0: mundo novo 'modpack_coop2'; o antigo 'modpack_coop' fica intacto).
+$World     = if ($Manifest.server_name) { [string]$Manifest.server_name } else { 'modpack_coop' }
 $Zomboid   = Join-Path $env:USERPROFILE 'Zomboid'
 $BackupDir = Join-Path $Root '_backups'
 $LockName  = 'modpack_host.json'
@@ -291,13 +292,14 @@ function Invoke-ConfigureHost {
   $copied = 0
   foreach ($t in $targets) {
     if ($worldExists -and (Test-Path -LiteralPath $t)) { continue }
-    Copy-Item -LiteralPath (Join-Path $Root "host_templates\$(Split-Path $t -Leaf)") -Destination $t -Force; $copied++
+    $suffix = (Split-Path $t -Leaf).Substring($World.Length)   # .ini, _SandboxVars.lua, ...
+    Copy-Item -LiteralPath (Join-Path $Root "host_templates\modpack_coop$suffix") -Destination $t -Force; $copied++
   }
   if ($worldExists) { Write-Ok "Mundo existente: configuração do servidor mantida ($copied arquivo(s) que faltavam copiados do modelo)" }
   else { Write-Ok "Configuração do servidor (mundo novo) copiada para $srv" }
-  # memória do servidor: 4 GB se houver >= 16 GB de RAM, senão 3 GB
+  # memória do servidor: 6 GB com >= 20 GB de RAM (VM do host, 22 GB), 4 GB com >= 16 GB, senão 3 GB
   $ramGB = [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB)
-  $mem = if ($ramGB -ge 16) { 4096 } else { 3072 }
+  $mem = if ($ramGB -ge 20) { 6144 } elseif ($ramGB -ge 16) { 4096 } else { 3072 }
   $h = @{}
   if (Test-Path $hostIni) { foreach ($l in Get-Content $hostIni) { if ($l -match '^(\w+)=(.*)$') { $h[$Matches[1]] = $Matches[2] } } }
   $h['servername'] = $World; $h['memory'] = "$mem"
@@ -307,7 +309,7 @@ function Invoke-ConfigureHost {
   Set-ModKeybinds
   if (Test-Path $wd) { $l = Read-Lock; $g = if ($l) { $l.generation } else { 1 }; Write-Lock $env:COMPUTERNAME $g 'hospedando aqui' ; Show-Lock }
   Write-Host ''
-  Write-Host '  Agora: abra o PZ > HOSPEDAR > Nome do servidor = modpack_coop > COMEÇAR.'
+  Write-Host "  Agora: abra o PZ > HOSPEDAR > Nome do servidor = $World > COMEÇAR."
   Write-Host '  Convide o amigo pela Steam (Shift+Tab > amigo > Convidar) ou passe seu IP e a porta 16261.'
 }
 

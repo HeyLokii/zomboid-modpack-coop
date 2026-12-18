@@ -78,7 +78,7 @@ SandboxVars = {
     -- 7 = 0:00
     -- 8 = 2:00
     -- 9 = 5:00
-    StartTime = 2,
+    StartTime = 1,
     -- Determina se a hora do dia muda naturalmente ou se é sempre dia/noite. Padrão = Normal
     -- 1 = Normal
     -- 2 = Dia Infinito
@@ -128,53 +128,53 @@ SandboxVars = {
     -- 6 = 0-5 Anos
     AlarmDecay = 2,
     -- Quanto tempo depois da data de início padrão (9 de julho de 1993) as canalizações (por ex., lavatório) deixam de ser recursos infinitos de água. Mín.: -1 Máx.: 2147483647 Padrão: 14
-    WaterShutModifier = 14,
+    WaterShutModifier = 30,
     -- Quanto tempo depois da data de início padrão (9 de julho de 1993) a eletricidade mundial para de funcionar. Mín.: -1 Máx.: 2147483647 Padrão: 14
-    ElecShutModifier = 14,
+    ElecShutModifier = 30,
     -- Duração das baterias do alarme depois da eletricidade se desligar. Mín.: -1 Máx.: 2147483647 Padrão: 14
     AlarmDecayModifier = 14,
     -- Qualquer alimento que possa apodrecer ou estragar-se. Mín.: 0.00 Máx.: 4.00 Padrão: 0.80
-    FoodLootNew = 0.8,
+    FoodLootNew = 1.0,
     -- Todos os outros itens que podem ser lidos, incluindo livros, panfletos e jornais. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
     LiteratureLootNew = 0.6,
     -- Livros que fornecem multiplicadores de XP para habilidades. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    SkillBookLoot = 0.6,
+    SkillBookLoot = 1.0,
     -- Itens que ensinam receitas. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    RecipeResourceLoot = 0.6,
+    RecipeResourceLoot = 1.0,
     -- Medicamentos, ligaduras e material de primeiros socorros. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    MedicalLootNew = 0.6,
+    MedicalLootNew = 0.8,
     -- Canas de Pesca, Tendas, equipamento de campismo, etc. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    SurvivalGearsLootNew = 0.6,
+    SurvivalGearsLootNew = 1.0,
     -- Alimentos enlatados e desidratados, bebidas. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    CannedFoodLootNew = 0.6,
+    CannedFoodLootNew = 0.8,
     -- Armas que não são ferramentas de outras categorias. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    WeaponLootNew = 0.6,
+    WeaponLootNew = 0.8,
     -- Também inclui acessórios de armas. Mín.: 0.00 Máx.: 4.00 Padrão: 1.20
     RangedWeaponLootNew = 1.2,
     -- Munição solta, caixas e carregadores. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    AmmoLootNew = 0.6,
+    AmmoLootNew = 0.8,
     -- Peças de veículos e as ferramentas necessárias para a sua instalação. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    MechanicsLootNew = 0.6,
+    MechanicsLootNew = 1.0,
     -- Tudo o restante. Também afeta o forrageio de todos os itens em zonas de Cidade/Estrada. Mín.: 0.00 Máx.: 4.00 Padrão: 0.80
     OtherLootNew = 0.8,
     -- Todos os itens vestíveis que não sejam recipientes. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    ClothingLootNew = 0.6,
+    ClothingLootNew = 0.8,
     -- Mochilas e outros recipientes equipáveis/utilizáveis, por ex., estojos. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    ContainerLootNew = 0.6,
+    ContainerLootNew = 0.8,
     -- Chaves de edifícios/carros, porta-chaves e fechaduras. Mín.: 0.00 Máx.: 4.00 Padrão: 0.40
-    KeyLootNew = 0.4,
+    KeyLootNew = 0.6,
     -- Cassetes VHS e CD. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
     MediaLootNew = 0.6,
     -- Itens Spiffo, peluches e outros itens de lembrança colecionáveis, por ex., fotografias. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
     MementoLootNew = 0.6,
     -- Itens que são utilizados na culinária, incluindo aqueles que podem ser armas (por ex., facas). Não incluem comida. Incluem itens utilizáveis e não utilizáveis. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    CookwareLootNew = 0.6,
+    CookwareLootNew = 0.8,
     -- Itens e armas que são utilizadas como ingredientes para fabricar ou construir. Esta categoria geral não inclui itens que pertencem a outras categorias, tais como utensílios de cozinha ou medicamentos. Não inclui Ferramentas. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    MaterialLootNew = 0.6,
+    MaterialLootNew = 1.0,
     -- Itens de armas que são utilizadas na agricultura animal e vegetal, tais como Sementes, Espátulas ou Pás. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    FarmingLootNew = 0.6,
+    FarmingLootNew = 1.0,
     -- Itens e armas que são Ferramentas que não se enquadram noutras categorias, tais como Mecânica ou Agricultura. Mín.: 0.00 Máx.: 4.00 Padrão: 0.60
-    ToolLootNew = 0.6,
+    ToolLootNew = 1.0,
     -- <BHC> [!] É recomendado NÃO MUDAR isto. [!] <RGB:1,1,1>   Pode ser utilizado para ajustar o número de lançamentos feitos nos sistemas de saque quando o saque é recolocado. Não reduz o número de lançamentos abaixo de 1. Pode afetar negativamente o desempenho se estiver com valores altos. É recomendado não mudar isto. Mín.: 0.10 Máx.: 100.00 Padrão: 1.00
     RollsMultiplier = 1.0,
     -- Uma lista separada por vírgulas de tipos de itens que não são recolocados como saque normal.
@@ -266,7 +266,7 @@ SandboxVars = {
     -- 4 = Ocasional
     -- 5 = Frequente
     -- 6 = Muito Frequente
-    LockedHouses = 6,
+    LockedHouses = 5,
     -- No momento da colocação, tens Batatas Fritas de Pacote, uma Garrafa de Água, uma Mochila Pequena, um Taco de Basebol e um Martelo.
     StarterKit = false,
     -- O valor nutricional da comida afeta o estado do jogador. Desativar isto impede o jogador de ganhar ou perder peso.
@@ -362,7 +362,7 @@ SandboxVars = {
     -- 5 = Normal
     -- 6 = Comum
     -- 7 = Abundante
-    GeneratorSpawning = 4,
+    GeneratorSpawning = 5,
     -- A frequência de um mapa saqueado ter notas escritas por um sobrevivente falecido. Padrão = Ocasional
     -- 1 = Nunca
     -- 2 = Extremamente Rara
@@ -379,7 +379,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Alta
     -- 5 = Muito Alta
-    ConstructionBonusPoints = 3,
+    ConstructionBonusPoints = 4,
     -- O nível de iluminação ambiente à noite. Padrão = Normal
     -- 1 = Breu
     -- 2 = Escuro
@@ -401,7 +401,7 @@ SandboxVars = {
     -- 3 = Alta
     InjurySeverity = 2,
     -- O tempo, em horas, até os cadáveres de zombies desaparecerem do mundo.  Se estiver no zero, não aparecem larvas nos cadáveres. Mín.: -1.00 Máx.: 2147483647.00 Padrão: 216.00
-    HoursForCorpseRemoval = 216.0,
+    HoursForCorpseRemoval = 96.0,
     -- Define o impacto que os corpos em decomposição têm na saúde e emoções do jogador. Padrão = Normal
     -- 1 = Nenhum
     -- 2 = Baixo
@@ -417,7 +417,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Alto
     -- 5 = Brutal
-    BloodLevel = 3,
+    BloodLevel = 2,
     -- Define a velocidade com que a roupa se suja, desgasta e ensanguenta. Padrão = Normal
     -- 1 = Desativada
     -- 2 = Lenta
@@ -435,12 +435,12 @@ SandboxVars = {
     -- 2 = Moderada
     -- 3 = Baixa
     -- 4 = Nenhuma
-    MaxFogIntensity = 1,
+    MaxFogIntensity = 3,
     -- Intensidade máxima de chuva. Padrão = Normal
     -- 1 = Normal
     -- 2 = Moderada
     -- 3 = Baixa
-    MaxRainFxIntensity = 1,
+    MaxRainFxIntensity = 3,
     -- Define se a neve acumula no chão.  Se estiver desativado, a neve continua a ser visível na vegetação e telhados.
     EnableSnowOnGround = true,
     -- Define se a luta corpo a corpo perturba o movimento.
@@ -453,7 +453,7 @@ SandboxVars = {
     -- 5 = Frequente
     -- 6 = Muito frequente
     -- 7 = Tenta Sempre
-    SurvivorHouseChance = 3,
+    SurvivorHouseChance = 4,
     -- A probabilidade de surgirem histórias de estrada, como cortes na estrada. Padrão = Rara
     -- 1 = Nunca
     -- 2 = Extremamente Rara
@@ -462,7 +462,7 @@ SandboxVars = {
     -- 5 = Frequente
     -- 6 = Muito frequente
     -- 7 = Tenta Sempre
-    VehicleStoryChance = 3,
+    VehicleStoryChance = 4,
     -- A probabilidade de surgirem histórias em zonas específicas do mapa, como em acampamentos numa floresta. Padrão = Rara
     -- 1 = Nunca
     -- 2 = Extremamente Rara
@@ -471,7 +471,7 @@ SandboxVars = {
     -- 5 = Frequente
     -- 6 = Muito frequente
     -- 7 = Tenta Sempre
-    ZoneStoryChance = 3,
+    ZoneStoryChance = 4,
     -- Permite selecionar qualquer peça de roupa no jogo durante a personalização de personagens
     AllClothesUnlocked = false,
     -- Define se a água contaminada tem um sinal de aviso.
@@ -484,9 +484,9 @@ SandboxVars = {
     -- 3 = Baixa
     -- 4 = Normal
     -- 5 = Alta
-    CarSpawnRate = 3,
+    CarSpawnRate = 4,
     -- Ruído do motor geral para os zombies. Mín.: 0.00 Máx.: 100.00 Padrão: 1.00
-    ZombieAttractionMultiplier = 1.0,
+    ZombieAttractionMultiplier = 0.7,
     -- Define se os veículos encontrados estão trancados, precisam de chave para arrancar, etc.
     VehicleEasyUse = false,
     -- Define o nível de gasolina nos depósito dos veículos encontrados. Padrão = Pouca
@@ -496,15 +496,15 @@ SandboxVars = {
     -- 4 = Muita
     -- 5 = Bastante
     -- 6 = Cheio
-    InitialGas = 2,
+    InitialGas = 3,
     -- Se estiver ativado, as bombas de gasolina nunca ficam sem combustível
     FuelStationGasInfinite = false,
     -- A quantidade mínima de gasolina que pode surgir em bombas de gasolina. Ativa a caixa Avançado abaixo para usar uma quantidade personalizada. Mín.: 0.00 Máx.: 1.00 Padrão: 0.00
-    FuelStationGasMin = 0.0,
+    FuelStationGasMin = 0.3,
     -- A quantidade máxima de gasolina que pode surgir em bombas de gasolina. Ativa a caixa Avançado abaixo para usar uma quantidade personalizada. Mín.: 0.00 Máx.: 1.00 Padrão: 0.80
-    FuelStationGasMax = 0.8,
+    FuelStationGasMax = 1.0,
     -- A probabilidade inicial, em percentagem, de bombas de gasolina individuais não terem combustível. Mín.: 0 Máx.: 100 Padrão: 20
-    FuelStationGasEmptyChance = 20,
+    FuelStationGasEmptyChance = 5,
     -- A probabilidade de carros estarem trancados Padrão = Ocasional
     -- 1 = Nunca
     -- 2 = Extremamente Rara
@@ -514,21 +514,21 @@ SandboxVars = {
     -- 6 = Muito frequente
     LockedCar = 4,
     -- Quanto combustível consomem os veículos. Mín.: 0.00 Máx.: 100.00 Padrão: 1.00
-    CarGasConsumption = 1.0,
+    CarGasConsumption = 0.8,
     -- Estado geral dos veículos descobertos. Padrão = Normal
     -- 1 = Muito Baixo
     -- 2 = Baixo
     -- 3 = Normal
     -- 4 = Alto
     -- 5 = Muito Alto
-    CarGeneralCondition = 3,
+    CarGeneralCondition = 4,
     -- Os danos sofridos por veículos em acidentes. Padrão = Normal
     -- 1 = Muito Baixo
     -- 2 = Baixo
     -- 3 = Normal
     -- 4 = Alto
     -- 5 = Muito Alto
-    CarDamageOnImpact = 3,
+    CarDamageOnImpact = 2,
     -- Danos sofridos pelo jogador numa colisão. Padrão = Nenhum
     -- 1 = Nenhum
     -- 2 = Baixos
@@ -549,20 +549,20 @@ SandboxVars = {
     -- Define se o jogador pode sofrer danos num acidente de carro.
     PlayerDamageFromCrash = true,
     -- Quantas horas no jogo é que uma sirene demora a silenciar-se. Mín.: 0.00 Máx.: 168.00 Padrão: 0.00
-    SirenShutoffHours = 0.0,
+    SirenShutoffHours = 0.5,
     -- A probabilidade de encontrar veículos com gasolina no depósito. Padrão = Normal
     -- 1 = Baixa
     -- 2 = Normal
     -- 3 = Alta
-    ChanceHasGas = 2,
+    ChanceHasGas = 3,
     -- Define se o jogador pode descobrir um carro que foi mantido e cuidado  após o início da infeção Knox. Padrão = Baixa
     -- 1 = Nenhum
     -- 2 = Baixa
     -- 3 = Normal
     -- 4 = Alta
-    RecentlySurvivorVehicles = 2,
+    RecentlySurvivorVehicles = 3,
     -- Define se certas armas de luta corpo a corpo podem atingir vários zombies com um golpe.
-    MultiHitZombies = false,
+    MultiHitZombies = true,
     -- Hipótese de sofrer uma mordida quando um zombie ataca por trás. Padrão = Alta
     -- 1 = Baixa
     -- 2 = Média
@@ -577,7 +577,7 @@ SandboxVars = {
     -- 4 = Normal
     -- 5 = Lenta
     -- 6 = Muito Lenta
-    AnimalStatsModifier = 4,
+    AnimalStatsModifier = 5,
     -- Velocidade da redução das estatísticas meta dos animais (fome, sede, etc.). Padrão = Normal
     -- 1 = Extremamente Rápida
     -- 2 = Muito Rápida
@@ -628,7 +628,7 @@ SandboxVars = {
     -- 7 = Sempre
     AnimalRanchChance = 5,
     -- O número de horas de crescimento da relva após ser  comida por um animal ou cortada pelo jogador. Mín.: 1 Máx.: 9999 Padrão: 240
-    AnimalGrassRegrowTime = 240,
+    AnimalGrassRegrowTime = 168,
     -- Define se uma raposa meta (ou seja, não visível no jogo) pode atacar  as tuas galinhas se a porta do galinheiro estiver aberta durante a noite.
     AnimalMetaPredator = false,
     -- Define se os animais com época de acasalamento a respeitam.  Caso contrário, podem reproduzir-se/pôr ovos todo o ano.
@@ -642,7 +642,7 @@ SandboxVars = {
     -- 6 = Muito Lenta
     AnimalEggHatch = 4,
     -- Se estiver ativado, os chamamentos dos animais atraem zombies nas proximidades.
-    AnimalSoundAttractZombies = true,
+    AnimalSoundAttractZombies = false,
     -- A probabilidade de os animais deixarem pegadas. Padrão = Ocasional
     -- 1 = Nunca
     -- 2 = Extremamente rara
@@ -690,15 +690,15 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Abundante
     -- 5 = Muito Abundante
-    FishAbundance = 2,
+    FishAbundance = 3,
     -- Quando uma habilidade está neste nível ou acima, a televisão/cassetes/outra multimédia  não dão EXP. Mín.: 0 Máx.: 10 Padrão: 3
-    LevelForMediaXPCutoff = 3,
+    LevelForMediaXPCutoff = 5,
     -- Quando uma habilidade está neste nível ou acima, a destruição de mobília não dá EXP para a habilidade relevante. Não se aplica a Eletricidade. Mín.: 0 Máx.: 10 Padrão: 0
-    LevelForDismantleXPCutoff = 0,
+    LevelForDismantleXPCutoff = 5,
     -- O número de dias até que as manchas de sangue antigas sejam removidas. A remoção ocorre quando são carregados pedaços de mapa. Zero significa que nunca desaparecem. Mín.: 0 Máx.: 365 Padrão: 0
-    BloodSplatLifespanDays = 0,
+    BloodSplatLifespanDays = 7,
     -- O número de dias até ser possível beneficiar de ler itens de literatura já lidos. Mín.: 1 Máx.: 365 Padrão: 45
-    LiteratureCooldown = 45,
+    LiteratureCooldown = 15,
     -- Define se há um rendimento decrescente nos pontos de atributos bónus provenientes da seleção de vários atributos negativos. Padrão = Nenhuma
     -- 1 = Nenhuma
     -- 2 = Penalidade de 1 ponto por cada 3 atributos negativos selecionados
@@ -706,7 +706,7 @@ SandboxVars = {
     -- 4 = Penalidade de 1 ponto por cada atributo negativo selecionado após o primeiro
     NegativeTraitsPenalty = 1,
     -- O número de minutos no jogo que demora a ler uma página de um livro de habilidades. Mín.: 0.00 Máx.: 60.00 Padrão: 2.00
-    MinutesPerPage = 2.0,
+    MinutesPerPage = 1.0,
     -- Quando está ativado, as plantações e ervas que crescem dentro de edifícios vão morrer. Não afeta plantas domésticas.
     KillInsideCrops = true,
     -- Quando está ativado, o crescimento de plantas é afetado pelas estações.
@@ -714,9 +714,9 @@ SandboxVars = {
     -- <BHC> [!] NÃO é recomendado modificar isto. Isto pode resultar em problemas de desempenho. [!] <RGB:1,1,1>   Quando está ativado, é possível colocar terra e é possível praticar agricultura em outros locais para além do solo.
     PlaceDirtAboveground = false,
     -- A rapidez do crescimento das plantas. Mín.: 0.10 Máx.: 100.00 Padrão: 1.00
-    FarmingSpeedNew = 1.0,
+    FarmingSpeedNew = 1.5,
     -- A abundância das colheitas. Mín.: 0.10 Máx.: 10.00 Padrão: 1.00
-    FarmingAmountNew = 1.0,
+    FarmingAmountNew = 1.5,
     -- A probabilidade de encontrar edifícios já saqueados. Ativa a caixa Avançado abaixo para usar um número personalizado. Mín.: 0 Máx.: 200 Padrão: 25
     MaximumLooted = 25,
     -- Dias até alcançar a Probabilidade Máxima de Edifícios Saqueados. Mín.: 0 Máx.: 3650 Padrão: 90
@@ -736,7 +736,7 @@ SandboxVars = {
     -- Se estiver ativado, a roupa com tons aleatórios não será escura ao ponto de ser preta.
     NoBlackClothes = true,
     -- Desativa as probabilidades de falhar quando estás a trepar cordas de lençol ou escalar muros.
-    EasyClimbing = false,
+    EasyClimbing = true,
     -- O número máximo de horas de combustível que pode ser colocado numa fogueira, forno a lenha, etc. Mín.: 1 Máx.: 168 Padrão: 8
     MaximumFireFuelHours = 8,
     -- Substitui a mecânica de probabilidade de acertar com cálculos de probabilidade de causar dano.  Este modo prioriza a mira dos jogadores. Padrão = Apenas Zombies
@@ -745,13 +745,13 @@ SandboxVars = {
     -- 3 = Todos os tipos de alvo
     FirearmUseDamageChance = 2,
     -- Multiplicador para a distância à qual os zombies conseguem ouvir tiros. Mín.: 0.20 Máx.: 2.00 Padrão: 1.00
-    FirearmNoiseMultiplier = 1.0,
+    FirearmNoiseMultiplier = 0.8,
     -- Multiplicador de probabilidade de encravamento de arma. Se for 0, o encravamento é desativado. Mín.: 0.00 Máx.: 10.00 Padrão: 1.00
-    FirearmJamMultiplier = 1.0,
+    FirearmJamMultiplier = 0.7,
     -- Multiplicador de efeitos Humor que afeta a probabilidade de acertar. Se for 0, a penalidade de Humor é desativada. Mín.: 0.00 Máx.: 10.00 Padrão: 1.00
-    FirearmMoodleMultiplier = 1.0,
+    FirearmMoodleMultiplier = 0.8,
     -- Multiplicador dos efeitos do clima, tais como vento, chuva e nevoeiro, na probabilidade de acertar. Se for 0, os efeitos do clima são desativados. Mín.: 0.00 Máx.: 10.00 Padrão: 1.00
-    FirearmWeatherMultiplier = 1.0,
+    FirearmWeatherMultiplier = 0.8,
     -- Ativar para que acessórios de cabeça, como máscaras de soldadura, afetem a probabilidade de acerto
     FirearmHeadGearEffect = true,
     -- Probabilidade de transformar um pavimento de terra batida num chão de barro. Aplicável a lagos. Mín.: 0.00 Máx.: 1.00 Padrão: 0.05
@@ -759,7 +759,7 @@ SandboxVars = {
     -- Probabilidade de transformar um pavimento de terra batida num chão de barro. Aplicável a rios. Mín.: 0.00 Máx.: 1.00 Padrão: 0.05
     ClayRiverChance = 0.05,
     -- Mín.: 1 Máx.: 100 Padrão: 20
-    GeneratorTileRange = 20,
+    GeneratorTileRange = 30,
     -- A quantos andares acima e abaixo um gerador consegue fornecer eletricidade. Mín.: 1 Máx.: 15 Padrão: 3
     GeneratorVerticalPowerRange = 3,
     Basement = {
@@ -775,13 +775,13 @@ SandboxVars = {
     },
     Map = {
         -- Se estiver ativado, é visível uma janela com um minimapa.
-        AllowMiniMap = false,
+        AllowMiniMap = true,
         -- Se estiver ativado, é possível aceder ao mapa do mundo.
         AllowWorldMap = true,
         -- Se estiver ativado, o mapa do mundo está preenchido na totalidade no início do jogo.
         MapAllKnown = false,
         -- Se estiver ativado, os mapas só podem ser lidos se houver uma fonte de luz.
-        MapNeedsLight = true,
+        MapNeedsLight = false,
     },
     ZombieLore = {
         -- Velocidade de movimento dos zombies. Padrão = Aleatório
@@ -803,7 +803,7 @@ SandboxVars = {
         -- 2 = Normal
         -- 3 = Frágil
         -- 4 = Aleatório
-        Toughness = 4,
+        Toughness = 2,
         -- Transmissão do vírus Knox. Padrão = Sangue e Saliva
         -- 1 = Sangue e Saliva
         -- 2 = Só Saliva
@@ -915,7 +915,7 @@ SandboxVars = {
         -- Multiplicador da população de zombies desejada no início do jogo. Louca = 3,0, Muito Alta = 2,0, Alta = 1,5, Normal = 1,0, Baixa = 0,5, Nenhuma = 0,0. Mín.: 0.00 Máx.: 4.00 Padrão: 1.00
         PopulationStartMultiplier = 1.0,
         -- Multiplicador da população de zombies desejada no dia de pico. Louca = 3,0, Muito Alta = 2,0, Alta = 1,5, Normal = 1,0, Baixa = 0,5, Nenhuma = 0,0. Mín.: 0.00 Máx.: 4.00 Padrão: 1.50
-        PopulationPeakMultiplier = 1.5,
+        PopulationPeakMultiplier = 1.25,
         -- O dia em que a população atinge o seu pico. Mín.: 1 Máx.: 365 Padrão: 28
         PopulationPeakDay = 28,
         -- As horas que têm de passar para os zombies serem recolocados numa cela. Se for zero, a recolocação está desativada. Mín.: 0.00 Máx.: 8760.00 Padrão: 0.00
@@ -929,7 +929,7 @@ SandboxVars = {
         -- A distância que um zombie tenta caminhar em direção ao último som ouvido. Mín.: 10 Máx.: 1000 Padrão: 100
         FollowSoundDistance = 100,
         -- Tamanho dos grupos formados por zombies reais se estiverem inativos. Zero significa que não formam grupos. Não se formam grupos em edifícios nem florestas. Mín.: 0 Máx.: 1000 Padrão: 20
-        RallyGroupSize = 20,
+        RallyGroupSize = 15,
         -- Percentagem em que os grupos de zombies podem variar em tamanho do padrão (tanto maior como mais pequenos).   Por exemplo, com variância de 50% com o tamanho padrão 20, os grupos vão variar entre 10 a 30 membros. Mín.: 0 Máx.: 100 Padrão: 50
         RallyGroupSizeVariance = 50,
         -- Distância percorrida por zombies reais para formar grupos se estiverem inativos. Mín.: 5 Máx.: 50 Padrão: 20
@@ -1182,7 +1182,7 @@ SandboxVars = {
     },
     TOC = {
         -- Mín.: 1 Máx.: 10 Padrão: 1
-        CicatrizationSpeed = 1,
+        CicatrizationSpeed = 2,
         -- Mín.: 0 Máx.: 5 Padrão: 1
         WoundDirtynessMultiplier = 1,
         -- Mín.: 1 Máx.: 3 Padrão: 2
@@ -1201,7 +1201,7 @@ SandboxVars = {
         DiagnosisMinDoctor = 2,
         RevealOutcome = false,
         -- Mín.: 0.00 Máx.: 5.00 Padrão: 1.00
-        SurgeryRiskMultiplier = 1.0,
+        SurgeryRiskMultiplier = 0.7,
         -- Mín.: 0 Máx.: 80 Padrão: 25
         ScreamRadius = 25,
         -- Mín.: 0 Máx.: 50 Padrão: 30
@@ -1220,7 +1220,7 @@ SandboxVars = {
         -- Mín.: 1 Máx.: 5 Padrão: 2
         SepsisSpeed = 2,
         -- Mín.: 0 Máx.: 14 Padrão: 5
-        ConvalescenceDays = 5,
+        ConvalescenceDays = 3,
         PhantomPain = true,
         CarryPenalty = true,
         ProsthesisWear = true,
@@ -1276,9 +1276,9 @@ SandboxVars = {
     },
     AmmoLootDropGunsOfMarzB42 = {
         -- Mín.: 0.00 Máx.: 100.00 Padrão: 1.80
-        DropRate = 1.8,
+        DropRate = 1.0,
         -- Mín.: 1 Máx.: 99 Padrão: 10
-        LooseRoundsMax = 10,
+        LooseRoundsMax = 6,
         ArmedZombiesOnly = false,
         Ammo9x19_Bullet = true,
         Ammo45_Bullet = true,
@@ -1318,7 +1318,7 @@ SandboxVars = {
     },
     AmmoLootDropGunsOfMarzB42Box = {
         -- Mín.: 0.00 Máx.: 100.00 Padrão: 0.18
-        DropRate = 0.18,
+        DropRate = 0.1,
         ArmedZombiesOnly = false,
         Ammo9x19_Box = true,
         Ammo45_Box = true,
@@ -1423,7 +1423,7 @@ SandboxVars = {
     },
     AmmoLootDropGunsOfMarzB42Magazine = {
         -- Mín.: 0.00 Máx.: 100.00 Padrão: 0.50
-        DropRate = 0.5,
+        DropRate = 0.3,
         ArmedZombiesOnly = false,
         -- Mín.: 0.00 Máx.: 100.00 Padrão: 50.00
         MagazineLoaded = 50.0,
@@ -1508,9 +1508,9 @@ SandboxVars = {
         AvailableAllFluid = false,
         BathAndShowerSection = false,
         -- Mín.: 0.00 Máx.: 1.00 Padrão: 0.80
-        WashInBathConsumeWater = 0.8,
+        WashInBathConsumeWater = 0.6,
         -- Mín.: 0 Máx.: 200 Padrão: 80
-        ShowerConsumeWater = 80,
+        ShowerConsumeWater = 50,
         -- Mín.: 0 Máx.: 240 Padrão: 30
         BathingBenefitDailyMinutes = 30,
         DisableNegativeEffectsOfBathing = false,
@@ -1833,7 +1833,7 @@ SandboxVars = {
         ZombieOnly = false,
     },
     HB = {
-        PermanentCasings = true,
+        PermanentCasings = false,
         CustomIcons = true,
         CasingSounds = true,
         BanditsCasings = false,
@@ -1865,15 +1865,15 @@ SandboxVars = {
         -- Mín.: 1 Máx.: 1000 Padrão: 100
         TameThreshold = 100,
         -- Mín.: 0 Máx.: 30 Padrão: 0
-        MaxCompanions = 0,
+        MaxCompanions = 1,
         CombatEnabled = true,
         -- Mín.: 0.00 Máx.: 5.00 Padrão: 1.00
         DogDamageMultiplier = 1.0,
         UpkeepEnabled = true,
         -- Mín.: 0.00 Máx.: 5.00 Padrão: 1.00
-        NeedsRateMultiplier = 1.0,
+        NeedsRateMultiplier = 0.75,
         -- Mín.: 0.00 Máx.: 100.00 Padrão: 12.00
-        LoyaltyDecayPerDay = 12.0,
+        LoyaltyDecayPerDay = 8.0,
         ProteinNeedEnabled = true,
         -- Mín.: 6 Máx.: 168 Padrão: 72
         ProteinHours = 72,
@@ -1947,7 +1947,7 @@ SandboxVars = {
         -- Mín.: 3 Máx.: 10 Padrão: 6
         PinCount = 6,
         -- Mín.: 0 Máx.: 100 Padrão: 50
-        BreakChanceAtZeroSkill = 50,
+        BreakChanceAtZeroSkill = 35,
         -- Mín.: 0 Máx.: 100 Padrão: 5
         BreakChanceMinimum = 5,
         NoiseOnFail = true,
@@ -1957,7 +1957,7 @@ SandboxVars = {
         -- Mín.: 1 Máx.: 10 Padrão: 4
         RandomPinCountMin = 4,
         -- Mín.: 1 Máx.: 10 Padrão: 7
-        RandomPinCountMax = 7,
+        RandomPinCountMax = 6,
         -- Mín.: 3 Máx.: 10 Padrão: 8
         ReinforcedDoorPinCount = 8,
         -- Mín.: 90 Máx.: 900 Padrão: 180
@@ -2009,8 +2009,8 @@ SandboxVars = {
         ArmStrainPenaltyMultiplier = 1.0,
         -- Mín.: 0.25 Máx.: 3.00 Padrão: 1.00
         ArmStrainRecoveryMultiplier = 1.0,
-        DamagePlayers = true,
-        KnockDownPlayers = true,
+        DamagePlayers = false,
+        KnockDownPlayers = false,
         -- Mín.: 0 Máx.: 100 Padrão: 25
         PlayerKnockdownChance = 25,
         AffectCrawlers = true,

@@ -28,6 +28,15 @@ Antes: Steam aberta, Project Zomboid instalado e na versão 42.23.0
    (Shift+Tab > Amigos). Aceite o convite. Pode levar alguns minutos
    para entrar; não feche achando que travou.
 
+ATUALIZAR PARA UMA VERSAO NOVA (ex.: v1.1.0)
+- Baixe o ModpackCoop-vX.Y.Z.zip da pagina de Releases e extraia por cima
+  da pasta antiga (ou "git pull", se voce usa o git).
+- Com o jogo fechado: 1, depois 3, depois 2 (tem que dar "Tudo certo").
+- Os dois PCs precisam estar na MESMA versao do modpack.
+- v1.1.0: mundo novo "modpack_coop2" -> personagem nova. Para hospedar
+  voce tambem, use a opcao 4 (ela cria a config do servidor sem mexer
+  em mundo que ja exista).
+
 Deu erro? Rode 6 (Diagnosticar) e mande o diagnostico_*.txt gerado
 junto com %USERPROFILE%\Zomboid\console.txt para o HeyLoki.
 

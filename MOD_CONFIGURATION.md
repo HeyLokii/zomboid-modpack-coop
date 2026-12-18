@@ -78,4 +78,4 @@ O launcher aplica isso em *Configurar como Jogador* e *Configurar como Host* (fu
 
 ## Mods com opções no Sandbox (servidor)
 
-Ficam em `Zomboid\Server\modpack_coop_SandboxVars.lua` e valem para os dois. Os valores escolhidos e o porquê estão em `SERVER_SETTINGS.md`. Mude só com o servidor parado e, no próximo login, os dois jogadores recebem a mudança.
+Ficam em `Zomboid\Server\modpack_coop2_SandboxVars.lua` (v1.1.0) e valem para os dois. Os valores escolhidos e o porquê estão em `SERVER_SETTINGS.md`, seção *v1.1.0 → Mods* (Companion Dogs, The Only Cure, Neat Lockpicking, Take a Bath and Shower, Cye's Push Doors, cápsulas do Hot Brass, Ammo Loot Drop). Mude só com o servidor parado e, no próximo login, os dois jogadores recebem a mudança.

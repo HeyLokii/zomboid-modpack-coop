@@ -2,6 +2,38 @@
 
 Formato: cada mudança diz **o quê**, **por quê** e **como desfazer**.
 
+## 1.1.0 — 18/12/2026 (configuração final para jogar)
+
+**Mundo novo: `modpack_coop2`.** A hora de início (07:00) e a população inicial só valem na criação do mundo, então o servidor mudou de nome (campo novo `server_name` no manifesto). O mundo antigo `modpack_coop` **não foi apagado nem sobrescrito**. Pela regra do projeto, mundo novo seria versão MAIOR; ficou **1.1.0** a pedido do HeyLoki. Mods: os mesmos 117 / 104 itens (nenhum adicionado ou removido); a coleção da Steam não muda.
+
+### Servidor e mundo
+- `PVP` false → **true** (padrão do jogo), com `SafetySystem` ligado. Facções ligadas. Fogo amigo na facção fica **desligado** pela caixa *PvP na facção* (padrão desmarcada); não há opção de servidor para isso. Detalhes e plano B em `SERVER_SETTINGS.md`.
+- Início 9/7 às **07:00** (era 09:00); água e luz por **30 dias** (era 14).
+- Loot por categoria conforme o pedido (perecível 1.0, armas de fogo 1.2, munição 0.8, livros de perícia 1.0, chaves 0.6…); geradores Normal; postos com 30–100% de gasolina e 5% vazios; alcance do gerador 30.
+- Eventos: histórias/prédios aleatórios Ocasionais; corpos somem em 96 h; sangue Baixo e manchas somem em 7 dias; minimapa liberado e mapa sem precisar de luz.
+- Personagem: construção Alta, multi-acerto, armas de fogo mais fáceis (ruído 0.8, emperrar 0.7, moodle/clima 0.8), leitura 1 min/página e espera de 15 dias, cortes de XP no nível 5, escalada fácil.
+- Veículos: quantidade Normal, condição Alta, gasolina Alta/Normal, consumo 0.8, dano de batida Baixo, sirene desliga em 0.5 h, atração de zumbis 0.7.
+- Animais: necessidades caem devagar, capim volta em 168 h, som dos animais não atrai zumbis. Peixe Normal; agricultura 1.5×.
+- Zumbis: resistência Normal (era Aleatória).
+- *Desvios por desempenho* (não estavam no pedido): pico de população 1.5 → 1.25 e tamanho da horda 20 → 15. Para desfazer: `ZombieConfig.PopulationPeakMultiplier = 1.5`, `RallyGroupSize = 20`.
+- Tabela completa (antes → agora → por quê) em `SERVER_SETTINGS.md`, seção *v1.1.0*.
+
+### Mods
+- Companion Dogs: 1 cão por jogador, manutenção 0.75×, lealdade cai 8/dia. TOC: risco de cirurgia 0.7, convalescença 3 dias, cicatrização 2. Neat Lockpicking: quebra 35% sem perícia, até 6 pinos. Take a Bath and Shower: banho 50 L, banheira 0.6. Cye's Push Doors: não fere nem derruba jogador. Hot Brass: cápsulas não ficam para sempre. Ammo Loot Drop: menos munição de zumbis (1.8 → 1.0; caixa 0.18 → 0.1; carregador 0.5 → 0.3; até 6 balas soltas).
+
+### Launcher
+- O nome do mundo vem do manifesto (`server_name`). Os modelos continuam `host_templates/modpack_coop*` e são copiados com o nome novo.
+- Memória do servidor: **6 GB** se o PC tem ≥ 20 GB de RAM (VM do host, 22–24 GB), 4 GB se ≥ 16 GB, senão 3 GB.
+- Com mundo já existente, a opção 4 continua **sem** sobrescrever a config dele.
+- *Desfazer:* tirar `server_name` do manifesto volta para `modpack_coop`.
+
+### Neste PC
+- Opção 4 aplicada: `Server\modpack_coop2.*` criados a partir do modelo, `Lua\host.ini` = `servername=modpack_coop2`, `memory=6144`. Backups em `_backups\configs_20261218_1926*`. A trava de host é gravada quando a opção 4 roda com o mundo já criado (rode de novo depois da 1ª sessão).
+- Preset gráfico: sem mudança (o Desempenho já usa o modo mais leve do Viewpoint).
+
+### Testes
+- **Nenhum teste em jogo**, a pedido do HeyLoki. Conferido: nomes e faixas das opções contra os arquivos reais, `Nova-Versao.ps1 -SoConferir` e o launcher (opção 4 rodou).
+
 ## 1.0.0 — 18/12/2026 (primeira versão)
 
 Montado a partir do mundo de teste `teste_mp` (Build 42.23.0, 157 mods ativos no cliente), que foi **mantido intacto** como referência.
