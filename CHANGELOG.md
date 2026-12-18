@@ -57,6 +57,14 @@ Detalhes e valores em `SERVER_SETTINGS.md`.
 - `scripts/Nova-Versao.ps1`: confere a consistência do modpack e cria commit + tag de uma versão nova (regras em `CLAUDE.md`).
   - *Desfazer:* apagar a pasta `.git` desativa o versionamento sem afetar o modpack.
 
+### Distribuição
+
+- Coleção da Steam Workshop **3858263270** (não listada, conta HeyLoki) com exatamente os 104 itens de `workshop_items`, sem nenhum dos 41 removidos. Conferida item a item contra o manifesto.
+  - `steam_collection_id` no manifesto: a opção 1 do launcher abre a coleção ("Inscrever-se em todos") em vez das páginas de item uma a uma.
+  - *Desfazer:* tirar `steam_collection_id` do manifesto volta ao modo antigo (páginas de 10 em 10 / `links_workshop.html`).
+- `LEIA-ME_LUCAS.txt`: instalação resumida para quem só entra no mundo.
+- Release `v1.0.0` no GitHub com `ModpackCoop-v1.0.0.zip` (gerado por `git archive` da tag: só arquivos versionados; sem saves, backups, logs ou mods).
+
 ### Testes feitos
 
 O que foi testado está em `KNOWN_ISSUES.md` e `PERFORMANCE_REPORT.md`:

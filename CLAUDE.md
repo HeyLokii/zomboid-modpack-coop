@@ -40,7 +40,7 @@ Contexto para quem (pessoa ou IA) for mexer neste modpack. Documentação de uso
 - `removed[]` (`id`, `workshop_id`, `reason`).
 - `workshop_items[]`.
 
-O `Mods=`/`WorkshopItems=` de `host_templates/modpack_coop.ini`, o `MOD_LIST.md` e o `mods\default.txt` que o launcher escreve **têm que bater com o manifesto**. Ao mudar um mod: manifesto → template → MOD_LIST → CHANGELOG → subir `version`.
+O `Mods=`/`WorkshopItems=` de `host_templates/modpack_coop.ini`, o `MOD_LIST.md` e o `mods\default.txt` que o launcher escreve **têm que bater com o manifesto**. Ao mudar um mod: manifesto → template → MOD_LIST → coleção da Steam (`steam_collection_id`, conta HeyLoki) → CHANGELOG → subir `version`.
 
 `host_templates/` serve **só para mundo novo**. O launcher não sobrescreve a config de um mundo que já existe, porque o `ResetID` do mundo atual é diferente do modelo.
 

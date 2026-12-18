@@ -1,0 +1,34 @@
+﻿ModpackCoop v1.0.0 - Project Zomboid 42.23.0 - instalação para o Lucas
+======================================================================
+
+Antes: Steam aberta, Project Zomboid instalado e na versão 42.23.0
+(aparece no canto do menu principal). Uns 3 GB livres.
+
+1. Extraia este zip em qualquer lugar (ex.: Documentos\ModpackCoop).
+
+2. Abra a coleção na Steam e clique em "Inscrever-se em todos":
+   https://steamcommunity.com/sharedfiles/filedetails/?id=3858263270
+   (São 104 itens. Não assine outros mods para este mundo.)
+
+3. Espere a Steam baixar tudo: Biblioteca > Downloads (~3 GB).
+
+4. Dê dois cliques em ModpackCoop.bat e escolha 1.
+   Ele instala o ZombieBuddy (carregador dos mods Java), com backup.
+
+5. Abra o jogo UMA vez até o menu principal. Vão aparecer ~10 janelas
+   do ZombieBuddy: responda "Sim" e marque para lembrar. Feche o jogo.
+   O primeiro início demora uns 4 minutos.
+
+6. No ModpackCoop.bat, com o jogo fechado:
+   3 = Configurar como Jogador (ativa os 117 mods na ordem certa)
+   5 = Preset gráfico (Equilibrado; Desempenho se for notebook fraco)
+   2 = Verificar -> tem que terminar em "Tudo certo".
+
+7. Para jogar: o HeyLoki hospeda e te convida pela Steam
+   (Shift+Tab > Amigos). Aceite o convite. Pode levar alguns minutos
+   para entrar; não feche achando que travou.
+
+Deu erro? Rode 6 (Diagnosticar) e mande o diagnostico_*.txt gerado
+junto com %USERPROFILE%\Zomboid\console.txt para o HeyLoki.
+
+Guia completo: README.md (teclas em MOD_CONFIGURATION.md).

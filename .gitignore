@@ -48,3 +48,6 @@ __pycache__/
 *.bak
 *.bak-*
 *.tmp
+
+# Pacotes de distribuição gerados (vão na Release do GitHub, não no repositório)
+dist/

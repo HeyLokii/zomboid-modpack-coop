@@ -2,6 +2,8 @@
 
 Modpack de **117 mods** (104 itens da Workshop) para o **Project Zomboid 42.23.0**, feito para o HeyLoki e o Lucas jogarem juntos num mundo hospedado por um dos dois (opção *Hospedar* do jogo, sem servidor dedicado).
 
+**Coleção da Steam Workshop (104 itens):** https://steamcommunity.com/sharedfiles/filedetails/?id=3858263270
+
 Prioridades, nesta ordem: **estabilidade → desempenho → jogabilidade → quantidade de mods**.
 
 > **Situação (18/12/2026):** o mundo abre, o checksum de mods passa com `DoLuaChecksum=true`, a criação de personagem e o salvamento funcionam, e reconectar devolve o mesmo personagem. **Ainda não foi testado com 2 jogadores ao mesmo tempo**, nem combate, armas de fogo ou veículos. Faça o roteiro “Primeiro teste com o Lucas” (abaixo) antes de levar o mundo a sério.
@@ -11,6 +13,7 @@ Prioridades, nesta ordem: **estabilidade → desempenho → jogabilidade → qua
 | Arquivo / pasta | Para quê |
 |---|---|
 | `ModpackCoop.bat` | **Launcher.** Dê dois cliques. Menu com as 9 funções abaixo |
+| `LEIA-ME_LUCAS.txt` | Instalação resumida, para quem vai só entrar no mundo |
 | `README.md` | Este guia |
 | `MOD_LIST.md` | Os 117 mods, em ordem de carregamento, com links e o que foi removido e por quê |
 | `MOD_CONFIGURATION.md` | **Teclas** e opções importantes dos mods, e conflitos de tecla |
@@ -36,10 +39,10 @@ Tudo usa só o que já vem no Windows (PowerShell + .bat). Os mods vêm **só da
 
 ## Instalação (fazer uma vez em cada PC)
 
-1. Copie a pasta `ModpackCoop` inteira para qualquer lugar (por exemplo, `Documentos`).
-2. Dê dois cliques em **`ModpackCoop.bat`** e escolha **1) Instalar / Atualizar mods**.
-   - Ele acha a Steam e o jogo sozinho e abre na Steam a página de cada item que falta, de 10 em 10.
-   - Em cada página clique em **Inscrever-se**. Se preferir clicar na lista inteira de uma vez, ela fica em `links_workshop.html`.
+1. Extraia o `ModpackCoop-v1.0.0.zip` (ou copie a pasta `ModpackCoop` inteira) para qualquer lugar, por exemplo `Documentos`.
+2. Abra a **coleção** na Steam e clique em **Inscrever-se em todos**: https://steamcommunity.com/sharedfiles/filedetails/?id=3858263270
+   - Ou: dê dois cliques em **`ModpackCoop.bat`** e escolha **1) Instalar / Atualizar mods**. Ele acha a Steam e o jogo sozinho e abre a coleção.
+   - A coleção tem exatamente os 104 itens do manifesto. Não assine mods fora dela: mod a mais no PC não atrapalha, mas mod a mais **ativo** quebra o checksum.
 3. Espere a Steam baixar tudo (*Biblioteca → Downloads*). Pode demorar: são ~3 GB.
 4. Rode **1** de novo. Agora ele instala o **ZombieBuddy**, que carrega os mods com código Java: copia 2 arquivos do próprio item da Workshop para a pasta do jogo, com backup.
 5. **Abra o jogo uma vez até o menu principal.** O ZombieBuddy vai abrir ~10 janelas, uma por mod Java, pedindo permissão. Responda **Sim** e marque para lembrar. Depois feche o jogo.
@@ -110,7 +113,7 @@ Se algo falhar, rode **6) Diagnosticar** no PC de quem teve o problema e guarde 
 
 | # | Função | O que faz | Precisa do jogo fechado |
 |---|---|---|---|
-| 1 | Instalar / Atualizar | Abre na Steam os itens da Workshop que faltam; instala o ZombieBuddy | não |
+| 1 | Instalar / Atualizar | Abre na Steam a coleção (se faltar item); instala o ZombieBuddy | não |
 | 2 | Verificar | Steam, jogo, 104 itens, 117 mods pelo ID, lista de mods ativa, ZombieBuddy, memória | não |
 | 3 | Configurar como Jogador | Escreve `mods\default.txt` com os 117 mods em ordem; corrige teclas do Gunworks | sim |
 | 4 | Configurar como Host | O mesmo do 3, mais a configuração do servidor (mundo novo) e a memória do servidor (4 GB se o PC tem ≥ 16 GB, senão 3 GB); marca o mundo como hospedado aqui | sim |
@@ -130,7 +133,8 @@ Toda alteração do launcher faz backup antes, em `_backups\configs_<data>_<tipo
 - **Jogo:** idem. Os dois precisam da mesma versão.
 - **Modpack:** o projeto fica no GitHub (repositório privado `HeyLokii/zomboid-modpack-coop`). Cada versão tem uma tag (`v1.0.0`, `v1.1.0`…) e uma seção no `CHANGELOG.md`.
   - Com git: `git pull` dentro da pasta `ModpackCoop`.
-  - Sem git: baixe o `.zip` da tag na página do repositório (Code → Download ZIP, ou aba Tags) e substitua a pasta. A pasta `_backups` não vem no zip; guarde a sua.
+  - Sem git: baixe o `ModpackCoop-vX.Y.Z.zip` da página **Releases** do repositório e substitua a pasta. A pasta `_backups` não vem no zip; guarde a sua.
+  - Se um mod entrar ou sair, atualize também a coleção da Steam (mesmos itens de `workshop_items` no manifesto).
   - Depois rode 1 → 2 → 3 (ou 4 no host). Os dois PCs precisam estar na **mesma versão** (veja `version` em `manifest/modpack_manifest.json` ou a primeira linha do *Verificar*).
   - O Lucas precisa ser adicionado como colaborador no GitHub (Settings → Collaborators) para ver o repositório privado.
 
