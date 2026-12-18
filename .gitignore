@@ -1,0 +1,50 @@
+# ModpackCoop — o que NUNCA vai para o repositório
+
+# Backups e mundos exportados pelo launcher (contêm saves e configs pessoais)
+_backups/
+*.zip
+
+# Gerados pelo launcher em cada PC
+diagnostico_*.txt
+links_workshop.html
+modpack_host.json
+.modpack_host.json
+
+# Saves, bancos e logs do jogo (caso alguém copie para cá por engano)
+Saves/
+db/
+*.db
+*.bin
+Logs/
+console.txt
+coop-console.txt
+*.log
+
+# Mods da Workshop / arquivos do jogo (baixados pela Steam, não versionados)
+workshop/
+mods/
+*.jar
+*.dll
+*.pack
+
+# Credenciais e configs locais
+*.env
+.env*
+*.key
+*.pem
+credentials*
+secrets*
+*.local.*
+.claude/settings.local.json
+
+# Sistema e editores
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.bak
+*.bak-*
+*.tmp

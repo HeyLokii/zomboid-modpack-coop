@@ -1,0 +1,4 @@
+# Mantém os bytes exatamente como foram testados (BOM do .ps1, finais de linha do .bat/.ini/.lua).
+# Sem conversão CRLF/LF pelo git em nenhum PC.
+* -text
+*.zip binary

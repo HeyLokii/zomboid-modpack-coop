@@ -1,0 +1,1712 @@
+{
+  "schema": 1,
+  "modpack": "ModpackCoop",
+  "version": "1.0.0",
+  "game_build": "42.23.0",
+  "generated": "2026-12-18",
+  "mods": [
+    {
+      "id": "ZombieBuddy",
+      "workshop_id": "3619862853",
+      "title": "ZombieBuddy",
+      "requires": [],
+      "updated": "2026-10-03",
+      "size_mb": 14.5,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "Viewpoint",
+      "workshop_id": "3809306528",
+      "title": "Project Viewpoint",
+      "requires": [
+        "ZombieBuddy"
+      ],
+      "updated": "2026-12-15",
+      "size_mb": 37.5,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "Redraw",
+      "workshop_id": "3818548144",
+      "title": "Redraw (Project viewpoint shaderpack)",
+      "requires": [
+        "Viewpoint"
+      ],
+      "updated": "2026-10-27",
+      "size_mb": 0.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "improvedhairmenubuild42",
+      "workshop_id": "3589548354",
+      "title": "Improved Hair Menu Build 42",
+      "requires": [],
+      "updated": "2026-12-01",
+      "size_mb": 2.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ihm_picker",
+      "workshop_id": "3589548354",
+      "title": "Improved Hair Menu Build 42",
+      "requires": [
+        "improvedhairmenubuild42"
+      ],
+      "updated": "2026-12-01",
+      "size_mb": 2.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "KATTAJ1_ClothesCore",
+      "workshop_id": "3470422050",
+      "title": "KATTAJ1 Clothes Core [B41/B42MP]",
+      "requires": [],
+      "updated": "2026-09-27",
+      "size_mb": 20.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "JnG_Umbrella_Corp_Uniform",
+      "workshop_id": "3675741487",
+      "title": "[J&G] Umbrella Corp Uniform [B42/41]",
+      "requires": [
+        "KATTAJ1_ClothesCore"
+      ],
+      "updated": "2026-12-15",
+      "size_mb": 27.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SWMG",
+      "workshop_id": "3722064198",
+      "title": "[42.21MP] Gunworks Framework",
+      "requires": [],
+      "updated": "2026-12-01",
+      "size_mb": 1.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "GunsOfMarz",
+      "workshop_id": "3722134990",
+      "title": "[42.22.2MP] GoM - Gunz of Marz",
+      "requires": [
+        "SWMG"
+      ],
+      "updated": "2026-12-01",
+      "size_mb": 60.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "PZVoxelStudioViewpoint",
+      "workshop_id": "3810302175",
+      "title": "6282 3D models for Viewpoint [sour_kisel]",
+      "requires": [],
+      "updated": "2026-12-07",
+      "size_mb": 319.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ViewpointFences",
+      "workshop_id": "3813723091",
+      "title": "Viewpoint 3D Fences and Gates (Beta)",
+      "requires": [
+        "Viewpoint",
+        "PZVoxelStudioViewpoint"
+      ],
+      "updated": "2026-10-04",
+      "size_mb": 180.2,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ViewpointInteriors",
+      "workshop_id": "3826550325",
+      "title": "Viewpoint Vehicle Interiors",
+      "requires": [
+        "Viewpoint",
+        "ZombieBuddy"
+      ],
+      "updated": "2026-12-15",
+      "size_mb": 101.1,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ProjectViewpointKI5VehiclePartsFix",
+      "workshop_id": "3815019204",
+      "title": "Project Viewpoint - KI5 Vehicle Parts Fix",
+      "requires": [
+        "ZombieBuddy",
+        "Viewpoint"
+      ],
+      "updated": "2026-10-11",
+      "size_mb": 0.2,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "BION_WarmUp",
+      "workshop_id": "3770091088",
+      "title": "Warm Up [B42.20 Port & Fixes]",
+      "requires": [],
+      "updated": "2026-08-23",
+      "size_mb": 0.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "LucilleBat",
+      "workshop_id": "3820654291",
+      "title": "[B42.21]Barbed Wire Baseball Bat",
+      "requires": [],
+      "updated": "2026-10-19",
+      "size_mb": 6.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "DIYWeapons",
+      "workshop_id": "3820870164",
+      "title": "DIY Gear - Craft Weapons, Armor, Tools & Parts",
+      "requires": [],
+      "updated": "2026-11-03",
+      "size_mb": 4.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "Where_My_Sledgies_At",
+      "workshop_id": "3756687957",
+      "title": "Where My Sledgies At?",
+      "requires": [],
+      "updated": "2026-09-06",
+      "size_mb": 0.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "DGVViewpointQoL",
+      "workshop_id": "3819316734",
+      "title": "Viewpoint Hands: Loot & Inventory [B42] + Controller support",
+      "requires": [
+        "ZombieBuddy",
+        "Viewpoint"
+      ],
+      "updated": "2026-10-30",
+      "size_mb": 1.4,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "DGVWindows3D",
+      "workshop_id": "3820833348",
+      "title": "3D Windows for Viewpoint [B42]",
+      "requires": [],
+      "updated": "2026-10-25",
+      "size_mb": 90.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "DGVCurtains",
+      "workshop_id": "3818873810",
+      "title": "[V2] 3D Curtains & Blinds - Project Viewpoint [B42]",
+      "requires": [],
+      "updated": "2026-10-25",
+      "size_mb": 18.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "LBB42",
+      "workshop_id": "3538353228",
+      "title": "Legendary Backpacks",
+      "requires": [],
+      "updated": "2026-11-14",
+      "size_mb": 168.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "HardwoodsPolicePack",
+      "workshop_id": "3687353319",
+      "title": "(B42) Hardwood's Swat Pack",
+      "requires": [],
+      "updated": "2026-09-12",
+      "size_mb": 9.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "FasterHoodOpening",
+      "workshop_id": "2584112711",
+      "title": "[B41/B42] Faster Hood Opening",
+      "requires": [],
+      "updated": "2026-01-26",
+      "size_mb": 0.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "DBFaster25",
+      "workshop_id": "3393821407",
+      "title": "[B42] Drag Bodies Faster",
+      "requires": [],
+      "updated": "2026-08-02",
+      "size_mb": 1.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "MinimalSidebar",
+      "workshop_id": "3642084851",
+      "title": "[B41/42] Minimal Sidebar (Auto Hide)",
+      "requires": [],
+      "updated": "2026-08-26",
+      "size_mb": 0.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ProperRagdolls",
+      "workshop_id": "3821280085",
+      "title": "Proper Ragdolls",
+      "requires": [],
+      "updated": "2026-10-17",
+      "size_mb": 45.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ViewpointRoofs",
+      "workshop_id": "3817294484",
+      "title": "Viewpoint - Roofs (WIP)",
+      "requires": [],
+      "updated": "2026-12-15",
+      "size_mb": 88.6,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ProjectViewpointADS",
+      "workshop_id": "3812612054",
+      "title": "Project Viewpoint: Recoil & ADS",
+      "requires": [
+        "ZombieBuddy",
+        "Viewpoint"
+      ],
+      "updated": "2026-10-15",
+      "size_mb": 1.4,
+      "java": true,
+      "added": true,
+      "note": "Mira/recuo (ADS) para Viewpoint, 325 mil inscritos, tag Multiplayer; substitui o ADS do Xanny Arms. Já estava baixado."
+    },
+    {
+      "id": "ViewpointAdvancedThrowables",
+      "workshop_id": "3813194971",
+      "title": "Viewpoint - Advanced Throwables",
+      "requires": [
+        "ZombieBuddy",
+        "Viewpoint"
+      ],
+      "updated": "2026-10-13",
+      "size_mb": 1.3,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "TheOnlyCurePlus",
+      "workshop_id": "3818733381",
+      "title": "The Only Cure+ (Field Surgery)",
+      "requires": [],
+      "updated": "2026-12-15",
+      "size_mb": 419.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ViewpointVisibleLoot",
+      "workshop_id": "3818189653",
+      "title": "Viewpoint - Visible Loot",
+      "requires": [
+        "Viewpoint"
+      ],
+      "updated": "2026-12-15",
+      "size_mb": 202.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "AttachmentsUI",
+      "workshop_id": "3816324722",
+      "title": "Attachments UI [B42]",
+      "requires": [],
+      "updated": "2026-12-14",
+      "size_mb": 1.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ExpandedStorage",
+      "workshop_id": "3777973578",
+      "title": "Expanded Storage - Build 42",
+      "requires": [],
+      "updated": "2026-08-14",
+      "size_mb": 0.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "NepSlowedDiscomfort",
+      "workshop_id": "3403721633",
+      "title": "Nepenthe's Slower Discomfort",
+      "requires": [],
+      "updated": "2026-03-09",
+      "size_mb": 1.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "NeatUI_Framework",
+      "workshop_id": "3508537032",
+      "title": "NeatUI Framework [B42]",
+      "requires": [],
+      "updated": "2026-12-17",
+      "size_mb": 2.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "NeatUI_XPDrop",
+      "workshop_id": "3760545452",
+      "title": "NeatUI XP Drop [42.21]",
+      "requires": [
+        "NeatUI_Framework"
+      ],
+      "updated": "2026-10-10",
+      "size_mb": 1.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ProjectWriting",
+      "workshop_id": "3796402502",
+      "title": "Project Writing [42.21]",
+      "requires": [],
+      "updated": "2026-10-10",
+      "size_mb": 12.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "MuzzleSmoke",
+      "workshop_id": "3787909643",
+      "title": "Muzzle Smoke",
+      "requires": [],
+      "updated": "2026-10-16",
+      "size_mb": 0.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "JumboTreeIndoorFix",
+      "workshop_id": "3774826484",
+      "title": "Jumbo Tree Indoor Fix",
+      "requires": [],
+      "updated": "2026-08-13",
+      "size_mb": 10.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "KillCount",
+      "workshop_id": "2553809727",
+      "title": "KillCount",
+      "requires": [],
+      "updated": "2026-11-30",
+      "size_mb": 0.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "NyxHunter",
+      "workshop_id": "3814086500",
+      "title": "Nyx Hunter - MRAP [B42]",
+      "requires": [],
+      "updated": "2026-10-06",
+      "size_mb": 19.4,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "damnlib",
+      "workshop_id": "3171167894",
+      "title": "that DAMN Library",
+      "requires": [],
+      "updated": "2026-12-14",
+      "size_mb": 44.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "62daimlerFerret",
+      "workshop_id": "3787530735",
+      "title": "'62 Daimler Ferret",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-10-15",
+      "size_mb": 9.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "84gageV300",
+      "workshop_id": "3171184800",
+      "title": "'84 Cadillac Gage LAV-300",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-08-27",
+      "size_mb": 14.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "KI5campers",
+      "workshop_id": "3670064951",
+      "title": "Campers!",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-09-17",
+      "size_mb": 28.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "97bushmaster",
+      "workshop_id": "2897390033",
+      "title": "'97 ADI Bushmaster",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-10-27",
+      "size_mb": 12.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "86oshkoshP19A",
+      "workshop_id": "2566953935",
+      "title": "'86 Oshkosh P19A + Military Trailers",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-01-15",
+      "size_mb": 22.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CleanHotBar",
+      "workshop_id": "3461263912",
+      "title": "Clean HotBar [B42]",
+      "requires": [],
+      "updated": "2026-12-02",
+      "size_mb": 0.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SMB_steps",
+      "workshop_id": "3813489363",
+      "title": "SMB steps",
+      "requires": [],
+      "updated": "2026-11-09",
+      "size_mb": 151.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "N&CsNarcotics",
+      "workshop_id": "3404956403",
+      "title": "N&C's Narcotics (42.20 UPDATED)",
+      "requires": [],
+      "updated": "2026-08-24",
+      "size_mb": 29.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42",
+      "workshop_id": "3779551393",
+      "title": "Ammo Loot Drop · Guns of Marz B42 · Zombies Drop Ammo",
+      "requires": [],
+      "updated": "2026-12-14",
+      "size_mb": 0.4,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "BCGRareWeapons",
+      "workshop_id": "2432621382",
+      "title": "Bushcraft Gear - Rare Weapons [B41/B42]",
+      "requires": [],
+      "updated": "2026-08-16",
+      "size_mb": 0.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "BCGTools",
+      "workshop_id": "2423906082",
+      "title": "Bushcraft Gear - Tools [B41/B42]",
+      "requires": [],
+      "updated": "2026-08-30",
+      "size_mb": 1.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ProjectViewpointQOL",
+      "workshop_id": "3811256204",
+      "title": "Project Viewpoint QOL",
+      "requires": [
+        "ZombieBuddy",
+        "Viewpoint"
+      ],
+      "updated": "2026-11-19",
+      "size_mb": 2.0,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ProjectViewpointNearVegetation",
+      "workshop_id": "3813172420",
+      "title": "Project Viewpoint: KK's TREE in 3D （Animated & Seasonal）",
+      "requires": [
+        "Viewpoint",
+        "ZombieBuddy"
+      ],
+      "updated": "2026-12-15",
+      "size_mb": 110.9,
+      "java": true,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ATakeABathAndShowerDepthMap",
+      "workshop_id": "3592172476",
+      "title": "[B42:SP/MP] Take A Bath And Shower",
+      "requires": [],
+      "updated": "2026-12-13",
+      "size_mb": 40.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "TakeABathAndShowerNew",
+      "workshop_id": "3592172476",
+      "title": "[B42:SP/MP] Take A Bath And Shower",
+      "requires": [
+        "ATakeABathAndShowerDepthMap"
+      ],
+      "updated": "2026-12-13",
+      "size_mb": 40.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "KATTAJ1_Military",
+      "workshop_id": "3470426196",
+      "title": "KATTAJ1 Military Pack [B41/B42MP]",
+      "requires": [
+        "KATTAJ1_ClothesCore"
+      ],
+      "updated": "2026-09-27",
+      "size_mb": 117.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "AliceGear",
+      "workshop_id": "3610005735",
+      "title": "ALICE Gear [B41/B42.20]",
+      "requires": [],
+      "updated": "2026-09-19",
+      "size_mb": 28.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "Buttstroke",
+      "workshop_id": "3394044313",
+      "title": "Buttstroke / Gun Stock Attack [B42]",
+      "requires": [],
+      "updated": "2026-09-10",
+      "size_mb": 2.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SPNCC",
+      "workshop_id": "3414634809",
+      "title": "Spongie's Character Customisation",
+      "requires": [],
+      "updated": "2026-08-25",
+      "size_mb": 2.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SPNCCDetails",
+      "workshop_id": "3414634809",
+      "title": "Spongie's Character Customisation",
+      "requires": [
+        "SPNCC"
+      ],
+      "updated": "2026-08-25",
+      "size_mb": 2.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SPNCCFaces",
+      "workshop_id": "3414634809",
+      "title": "Spongie's Character Customisation",
+      "requires": [
+        "SPNCC"
+      ],
+      "updated": "2026-08-25",
+      "size_mb": 2.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SPNRetextureCustom",
+      "workshop_id": "3340255334",
+      "title": "Spongie's Character Retexture",
+      "requires": [
+        "SPNCC"
+      ],
+      "updated": "2026-07-29",
+      "size_mb": 12.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SPNRetextureZombie",
+      "workshop_id": "3340255334",
+      "title": "Spongie's Character Retexture",
+      "requires": [],
+      "updated": "2026-07-29",
+      "size_mb": 12.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CarEnterExitFix",
+      "workshop_id": "3785695033",
+      "title": "[B42.20+] Vehicle Enter/Exit Fix",
+      "requires": [],
+      "updated": "2026-08-18",
+      "size_mb": 2.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "alicesWeaponSling",
+      "workshop_id": "3775549570",
+      "title": "Alice's Weapon Sling",
+      "requires": [],
+      "updated": "2026-12-16",
+      "size_mb": 1.4,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "alicesWeaponSlingRadialMenu",
+      "workshop_id": "3775549570",
+      "title": "Alice's Weapon Sling",
+      "requires": [
+        "alicesWeaponSling"
+      ],
+      "updated": "2026-12-16",
+      "size_mb": 1.4,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CarRoofFix",
+      "workshop_id": "3781616141",
+      "title": "[B42.20+] Vehicle Aim Roof Fix",
+      "requires": [],
+      "updated": "2026-09-10",
+      "size_mb": 3.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CarWeaponFix",
+      "workshop_id": "3783874874",
+      "title": "[B42.20+] Vehicle Weapon Clipping Fix",
+      "requires": [],
+      "updated": "2026-08-15",
+      "size_mb": 6.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "VanillaGearExpanded",
+      "workshop_id": "3401134276",
+      "title": "Vanilla Gear Expanded",
+      "requires": [],
+      "updated": "2026-09-07",
+      "size_mb": 6.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ItIsOfInterestToMe",
+      "workshop_id": "3796373365",
+      "title": "It is of interest to me!",
+      "requires": [],
+      "updated": "2026-12-03",
+      "size_mb": 7.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "KeepThemOut",
+      "workshop_id": "3811308208",
+      "title": "Keep Them Out - New Barricade System (B42.22) - SP",
+      "requires": [],
+      "updated": "2026-11-13",
+      "size_mb": 15.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "88toyotaHilux",
+      "workshop_id": "3435796523",
+      "title": "'88 Toyota Hilux",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-02-26",
+      "size_mb": 11.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "KI5trailers",
+      "workshop_id": "3330403100",
+      "title": "Trailers!",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-01-29",
+      "size_mb": 11.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "92amgeneralM998",
+      "workshop_id": "2642541073",
+      "title": "'92 AM General M998 + M101A3 Cargo trailer",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-10-27",
+      "size_mb": 24.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "92amgeneralM998extra",
+      "workshop_id": "2642541073",
+      "title": "'92 AM General M998 + M101A3 Cargo trailer",
+      "requires": [
+        "92amgeneralM998"
+      ],
+      "updated": "2026-10-27",
+      "size_mb": 24.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "89defender",
+      "workshop_id": "3570973322",
+      "title": "'89 LAND ROVER Defender",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-10-26",
+      "size_mb": 29.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CHStatusHUD",
+      "workshop_id": "3776182375",
+      "title": "CH Status HUD",
+      "requires": [],
+      "updated": "2026-10-15",
+      "size_mb": 3.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ZombieHunterBackpackB42",
+      "workshop_id": "3781842421",
+      "title": "Zombie Hunter Backpack [B42.20+]",
+      "requires": [],
+      "updated": "2026-08-30",
+      "size_mb": 4.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ChuckleberryFinnAlertSystem",
+      "workshop_id": "3077900375",
+      "title": "Mod Update and Alert System",
+      "requires": [],
+      "updated": "2026-12-12",
+      "size_mb": 0.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "errorMagnifier",
+      "workshop_id": "2896041179",
+      "title": "errorMagnifier",
+      "requires": [
+        "ChuckleberryFinnAlertSystem"
+      ],
+      "updated": "2026-11-30",
+      "size_mb": 0.4,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SwapIt",
+      "workshop_id": "2366717227",
+      "title": "Swap It",
+      "requires": [
+        "ChuckleberryFinnAlertSystem",
+        "errorMagnifier"
+      ],
+      "updated": "2026-12-12",
+      "size_mb": 0.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "VB_CommonSense",
+      "workshop_id": "3750253491",
+      "title": "Common Sense [B42.20+]",
+      "requires": [],
+      "updated": "2026-12-17",
+      "size_mb": 2.4,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ProximityInventory",
+      "workshop_id": "2847184718",
+      "title": "Proximity Inventory B42.20+ | We are so back",
+      "requires": [],
+      "updated": "2026-08-30",
+      "size_mb": 0.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "MarzVanillaGuns",
+      "workshop_id": "3773834525",
+      "title": "[42.21MP] Vanilla Weapons PLUS - Gunworks Edition",
+      "requires": [
+        "SWMG"
+      ],
+      "updated": "2026-09-20",
+      "size_mb": 3.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "HBVCEFb42",
+      "workshop_id": "3610677934",
+      "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+      "requires": [],
+      "updated": "2026-11-23",
+      "size_mb": 13.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "HBAmmoCraft",
+      "workshop_id": "3610677934",
+      "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+      "requires": [
+        "HBVCEFb42"
+      ],
+      "updated": "2026-11-23",
+      "size_mb": 13.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "HBTacReload",
+      "workshop_id": "3610677934",
+      "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+      "requires": [
+        "HBVCEFb42"
+      ],
+      "updated": "2026-11-23",
+      "size_mb": 13.1,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "FH",
+      "workshop_id": "2447729538",
+      "title": "Fluffy Hair [B41 & B42]",
+      "requires": [],
+      "updated": "2026-11-08",
+      "size_mb": 9.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SpnHair",
+      "workshop_id": "2463184726",
+      "title": "Spongie's Hair",
+      "requires": [
+        "FH"
+      ],
+      "updated": "2026-03-11",
+      "size_mb": 14.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SpnHairAPI",
+      "workshop_id": "3041733782",
+      "title": "Spongie's Hairstyle Unlocker",
+      "requires": [],
+      "updated": "2026-07-29",
+      "size_mb": 0.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SpnOpenClothBase",
+      "workshop_id": "2812326159",
+      "title": "Spongie's Open Jackets",
+      "requires": [],
+      "updated": "2026-07-29",
+      "size_mb": 5.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SpnOpenCloth",
+      "workshop_id": "2812326159",
+      "title": "Spongie's Open Jackets",
+      "requires": [
+        "SpnOpenClothBase"
+      ],
+      "updated": "2026-07-29",
+      "size_mb": 5.0,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SpnCloth",
+      "workshop_id": "2684285534",
+      "title": "Spongie's Clothing",
+      "requires": [
+        "SpnOpenClothBase"
+      ],
+      "updated": "2026-07-29",
+      "size_mb": 3.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CleanUI",
+      "workshop_id": "3437629766",
+      "title": "CleanUI [B42]",
+      "requires": [
+        "NeatUI_Framework"
+      ],
+      "updated": "2026-12-13",
+      "size_mb": 19.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "NeatUI_Equipment",
+      "workshop_id": "3790656296",
+      "title": "NeatUI Equipment [42.21]",
+      "requires": [
+        "NeatUI_Framework"
+      ],
+      "updated": "2026-10-19",
+      "size_mb": 1.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SmartRadialMenu",
+      "workshop_id": "3494108029",
+      "title": "Smart Radial Menu [B42 Stable]",
+      "requires": [],
+      "updated": "2026-12-16",
+      "size_mb": 0.8,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "FancyHandworkB42_19",
+      "workshop_id": "3771638611",
+      "title": "Fancy Handwork B42.20",
+      "requires": [],
+      "updated": "2026-08-04",
+      "size_mb": 7.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "BrutalHandwork",
+      "workshop_id": "3778038193",
+      "title": "Brutal Handwork Build 42 Patch",
+      "requires": [
+        "FancyHandworkB42_19"
+      ],
+      "updated": "2026-08-19",
+      "size_mb": 5.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CompanionDogs",
+      "workshop_id": "3740052292",
+      "title": "Companion Dogs [ALPHA]",
+      "requires": [],
+      "updated": "2026-12-01",
+      "size_mb": 34.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CompanionDogsMalinois",
+      "workshop_id": "3808688990",
+      "title": "CD: Belgian Malinois",
+      "requires": [
+        "CompanionDogs"
+      ],
+      "updated": "2026-12-01",
+      "size_mb": 4.4,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SkullysContainerRebalanced",
+      "workshop_id": "3698401476",
+      "title": "Skullys Lowerback Dufflebags, Chest Rigs + Fannypack, Container Rebalance [42.20]",
+      "requires": [],
+      "updated": "2026-08-12",
+      "size_mb": 4.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SkullysDufflesAndRigs",
+      "workshop_id": "3698401476",
+      "title": "Skullys Lowerback Dufflebags, Chest Rigs + Fannypack, Container Rebalance [42.20]",
+      "requires": [],
+      "updated": "2026-08-12",
+      "size_mb": 4.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "SkullysItemRebalance",
+      "workshop_id": "3698401476",
+      "title": "Skullys Lowerback Dufflebags, Chest Rigs + Fannypack, Container Rebalance [42.20]",
+      "requires": [],
+      "updated": "2026-08-12",
+      "size_mb": 4.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "FixedLightOnBeltAF",
+      "workshop_id": "3778709615",
+      "title": "[B42.22] Simple Belt Flashlight+ (Better Flashlights Compatible)",
+      "requires": [],
+      "updated": "2026-11-29",
+      "size_mb": 1.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "JnG_THORN_Uniform",
+      "workshop_id": "3781267190",
+      "title": "[J&G] T.H.O.R.N. Uniform!",
+      "requires": [],
+      "updated": "2026-12-14",
+      "size_mb": 10.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "BlackPowderGunsmithing",
+      "workshop_id": "3766140920",
+      "title": "Black Powder Gunsmithing",
+      "requires": [
+        "SWMG"
+      ],
+      "updated": "2026-11-25",
+      "size_mb": 10.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "damnlibGlass",
+      "workshop_id": "3171167894",
+      "title": "that DAMN Library",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-12-14",
+      "size_mb": 44.3,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "49ford8N",
+      "workshop_id": "3171176891",
+      "title": "'49 Ford 8N Tractor",
+      "requires": [
+        "damnlib"
+      ],
+      "updated": "2026-11-03",
+      "size_mb": 7.5,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "NiksMilitaryStuff",
+      "workshop_id": "3791086306",
+      "title": "[B42.20+MP] Nik's Military Stuff",
+      "requires": [],
+      "updated": "2026-12-06",
+      "size_mb": 25.6,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "Tuna_GunRacks",
+      "workshop_id": "3784677588",
+      "title": "3D Gun Racks",
+      "requires": [],
+      "updated": "2026-09-08",
+      "size_mb": 0.9,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "MultiPurposeItemRack",
+      "workshop_id": "3780806520",
+      "title": "Todds mods: Multi purpose item rack",
+      "requires": [],
+      "updated": "2026-11-06",
+      "size_mb": 0.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "ImprovisedSilencers",
+      "workshop_id": "3779164273",
+      "title": "Improvised Silencers - Build 42.20 Compatibility",
+      "requires": [],
+      "updated": "2026-08-24",
+      "size_mb": 2.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "NeatLockpicking",
+      "workshop_id": "3783535220",
+      "title": "Neat Lockpicking",
+      "requires": [
+        "NeatUI_Framework"
+      ],
+      "updated": "2026-10-05",
+      "size_mb": 8.7,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "CyesPushDoors",
+      "workshop_id": "3780683663",
+      "title": "Cye's Push Doors! [SP/MP]",
+      "requires": [],
+      "updated": "2026-09-17",
+      "size_mb": 1.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    },
+    {
+      "id": "VanillaOutfitsExpanded",
+      "workshop_id": "3783094058",
+      "title": "Vanilla Outfits Expanded",
+      "requires": [],
+      "updated": "2026-09-15",
+      "size_mb": 21.2,
+      "java": false,
+      "added": false,
+      "note": ""
+    }
+  ],
+  "removed": [
+    {
+      "id": "KenshiArsenal",
+      "workshop_id": "3849242482",
+      "reason": "581 MB, ~3 mil inscritos, pacote corpo-a-corpo fora do tema; custo de memória alto"
+    },
+    {
+      "id": "ScrapGunParts_GoM",
+      "workshop_id": "3852837713",
+      "reason": "Mod Java (servidor não carrega o componente Java), ~6 mil inscritos"
+    },
+    {
+      "id": "ClothingJava1993",
+      "workshop_id": "3814472954",
+      "reason": "Mod Java + 153 MB, ~36 mil inscritos; sobreposição com KATTAJ1/VOE/VGE"
+    },
+    {
+      "id": "DesertCargo",
+      "workshop_id": "3814472954",
+      "reason": "Parte do ClothingJava1993 (removido)"
+    },
+    {
+      "id": "OffTheRackFirstResponders1993",
+      "workshop_id": "3846986840",
+      "reason": "Depende de DesertCargo (removido); ~5 mil inscritos"
+    },
+    {
+      "id": "UmbrellaOS",
+      "workshop_id": "3848169656",
+      "reason": "265 MB, ~1,8 mil inscritos, atualizado ontem (instável); não essencial"
+    },
+    {
+      "id": "HondaRedMotorcycle",
+      "workshop_id": "3820556285",
+      "reason": "~2,5 mil inscritos; motos em B42 instáveis"
+    },
+    {
+      "id": "ExtendedVanillaWeapons",
+      "workshop_id": "3820580321",
+      "reason": "CVFE (110 MB) refaz armas vanilla - conflita com MarzVanillaGuns (Gunworks)"
+    },
+    {
+      "id": "XannyArmsCore",
+      "workshop_id": "3820971639",
+      "reason": "3 GB! Outro framework de armas sobreposto ao Gunworks/GoM"
+    },
+    {
+      "id": "XannyArmsGunPack",
+      "workshop_id": "3820971639",
+      "reason": "Parte do Xanny Arms (removido)"
+    },
+    {
+      "id": "XannyArmsViewpoint",
+      "workshop_id": "3820972331",
+      "reason": "Depende do Xanny Arms; substituído por ProjectViewpointADS"
+    },
+    {
+      "id": "ViewpointTrueBallistics",
+      "workshop_id": "3812864848",
+      "reason": "Componente Java não roda no servidor coop: em MP os acertos ficam limitados ao alcance vanilla (comportamento inconsistente)"
+    },
+    {
+      "id": "StalkerArmorPack",
+      "workshop_id": "3780092956",
+      "reason": "91 MB, ~5,6 mil inscritos, armaduras desbalanceadas"
+    },
+    {
+      "id": "StalkerArmorPackMoreSpawns01",
+      "workshop_id": "3780092956",
+      "reason": "Parte do Stalker (removido)"
+    },
+    {
+      "id": "StalkerArmorPackMoreSpawns02",
+      "workshop_id": "3780092956",
+      "reason": "Parte do Stalker (removido)"
+    },
+    {
+      "id": "CRMCombinedB42_045",
+      "workshop_id": "3807236467",
+      "reason": "~2,3 mil inscritos; armadura TWD redundante"
+    },
+    {
+      "id": "CommonwealthArmorB42",
+      "workshop_id": "3804970750",
+      "reason": "~3,6 mil inscritos; armadura TWD redundante"
+    },
+    {
+      "id": "TVFR",
+      "workshop_id": "3774168271",
+      "reason": "Substitui armas vanilla - conflita diretamente com MarzVanillaGuns (mesmos itens)"
+    },
+    {
+      "id": "TVFRMagazines",
+      "workshop_id": "3774168271",
+      "reason": "Parte do TVFR (removido)"
+    },
+    {
+      "id": "BBB",
+      "workshop_id": "3789055972",
+      "reason": "Indisponível na Workshop (removido pelo autor)"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Box",
+      "workshop_id": "3779551393",
+      "reason": "Zumbis dropando caixas de munição deixa o jogo fácil demais"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Carton",
+      "workshop_id": "3779551393",
+      "reason": "Idem (cartuchos em caixa grande)"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Crate",
+      "workshop_id": "3779551393",
+      "reason": "Idem (engradados)"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Magazine",
+      "workshop_id": "3779551393",
+      "reason": "Idem (carregadores)"
+    },
+    {
+      "id": "AmmoLootDropGunsOfMarzB42Weapon",
+      "workshop_id": "3779551393",
+      "reason": "Zumbis dropando armas deixa o jogo fácil demais"
+    },
+    {
+      "id": "The Long Dark Guns",
+      "workshop_id": "3762319745",
+      "reason": "Pacote de armas fora do Gunworks; sobreposição"
+    },
+    {
+      "id": "ProjectViewpointQOLControllerSupport",
+      "workshop_id": "3811256204",
+      "reason": "Suporte a controle - não usado; menos código ativo"
+    },
+    {
+      "id": "ViewpointImmersiveEffects",
+      "workshop_id": "3812984535",
+      "reason": "Indisponível na Workshop"
+    },
+    {
+      "id": "fol_Take_A_Bath_PortB42",
+      "workshop_id": "3485349033",
+      "reason": "Duplicado (versão antiga 41.1) do TakeABathAndShowerNew"
+    },
+    {
+      "id": "SPNCCDetailsHD",
+      "workshop_id": "3414634809",
+      "reason": "Texturas HD - custo de VRAM; o pacote Details normal continua"
+    },
+    {
+      "id": "DetailedFootwear",
+      "workshop_id": "3270190005",
+      "reason": "Sem atualização desde 01/2025 (pré-B42 estável)"
+    },
+    {
+      "id": "TwoWeaponsOnBack",
+      "workshop_id": "3778319798",
+      "reason": "Sobreposição com Alice's Weapon Sling"
+    },
+    {
+      "id": "FemaleModelFix",
+      "workshop_id": "3403604312",
+      "reason": "Sem atualização desde 01/2025; pode conflitar com retexturas Spongie"
+    },
+    {
+      "id": "YakiHRB42",
+      "workshop_id": "2787539183",
+      "reason": "Sem atualização desde 12/2024; retextura de cabelo redundante com FH/SpnHair"
+    },
+    {
+      "id": "TacHoldFork",
+      "workshop_id": "3788899474",
+      "reason": "Indisponível na Workshop"
+    },
+    {
+      "id": "MWPWeaponsB42",
+      "workshop_id": "3747202678",
+      "reason": "112 MB, mais um pacote de armas sobreposto"
+    },
+    {
+      "id": "jsling",
+      "workshop_id": "3713038671",
+      "reason": "Sobreposição com Alice's Weapon Sling"
+    },
+    {
+      "id": "jsling_four",
+      "workshop_id": "3713038671",
+      "reason": "Parte do JSling (removido)"
+    },
+    {
+      "id": "riflesling_twohand_melee",
+      "workshop_id": "3713038671",
+      "reason": "Parte do JSling (removido)"
+    },
+    {
+      "id": "isometricnomore",
+      "workshop_id": "3819166046",
+      "reason": "A câmera 3D/primeira pessoa já vem embutida no Viewpoint; duplicado (estava só no mods/default.txt do cliente)."
+    },
+    {
+      "id": "ViewpointMenu",
+      "workshop_id": "3813815383",
+      "reason": "Menu antigo do Viewpoint; o Viewpoint 0.1.7.x já tem as configurações próprias (tecla Delete). Estava só no mods/default.txt do cliente."
+    }
+  ],
+  "workshop_items": [
+    "3619862853",
+    "3809306528",
+    "3818548144",
+    "3589548354",
+    "3470422050",
+    "3675741487",
+    "3722064198",
+    "3722134990",
+    "3810302175",
+    "3813723091",
+    "3826550325",
+    "3815019204",
+    "3770091088",
+    "3820654291",
+    "3820870164",
+    "3756687957",
+    "3819316734",
+    "3820833348",
+    "3818873810",
+    "3538353228",
+    "3687353319",
+    "2584112711",
+    "3393821407",
+    "3642084851",
+    "3821280085",
+    "3817294484",
+    "3812612054",
+    "3813194971",
+    "3818733381",
+    "3818189653",
+    "3816324722",
+    "3777973578",
+    "3403721633",
+    "3508537032",
+    "3760545452",
+    "3796402502",
+    "3787909643",
+    "3774826484",
+    "2553809727",
+    "3814086500",
+    "3171167894",
+    "3787530735",
+    "3171184800",
+    "3670064951",
+    "2897390033",
+    "2566953935",
+    "3461263912",
+    "3813489363",
+    "3404956403",
+    "3779551393",
+    "2432621382",
+    "2423906082",
+    "3811256204",
+    "3813172420",
+    "3592172476",
+    "3470426196",
+    "3610005735",
+    "3394044313",
+    "3414634809",
+    "3340255334",
+    "3785695033",
+    "3775549570",
+    "3781616141",
+    "3783874874",
+    "3401134276",
+    "3796373365",
+    "3811308208",
+    "3435796523",
+    "3330403100",
+    "2642541073",
+    "3570973322",
+    "3776182375",
+    "3781842421",
+    "3077900375",
+    "2896041179",
+    "2366717227",
+    "3750253491",
+    "2847184718",
+    "3773834525",
+    "3610677934",
+    "2447729538",
+    "2463184726",
+    "3041733782",
+    "2812326159",
+    "2684285534",
+    "3437629766",
+    "3790656296",
+    "3494108029",
+    "3771638611",
+    "3778038193",
+    "3740052292",
+    "3808688990",
+    "3698401476",
+    "3778709615",
+    "3781267190",
+    "3766140920",
+    "3171176891",
+    "3791086306",
+    "3784677588",
+    "3780806520",
+    "3779164273",
+    "3783535220",
+    "3780683663",
+    "3783094058"
+  ]
+}
