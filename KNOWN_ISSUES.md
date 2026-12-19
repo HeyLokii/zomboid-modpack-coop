@@ -17,6 +17,7 @@ Tudo abaixo aparece nos logs ou no jogo com o modpack 1.0.0 no PZ 42.23.0.
 | `no such function "MarzVanillaGuns_OnCreate.AttachParts"` | Marz Vanilla Guns | Não | A função que pré-instala acessórios em algumas armas não existe nesta versão do mod, então essas armas aparecem sem acessório pré-montado. |
 | `no such function "Hardwood_OnCreateMaglight"` | Hardwood | Não | Função chamada ao gerar uma lanterna do mod não existe. A lanterna aparece, só sem esse ajuste inicial. |
 | `Property Name not found: TunaRackPiece` (servidor) | mod de móveis/racks (tile com propriedade desconhecida) | Não | Propriedade de tile que o 42.23 não conhece; o tile carrega sem ela. |
+| `FHhandleKeybinds` / `keybindID is null` em `aFancyHandwork.lua:126`, a cada tecla ou clique (milhares de vezes) | Fancy Handwork | Não | Bug do mod no 42.23 (pede a tecla da linha de título). Corrigido na v1.1.1 pelo mod local `ModpackCoopFix`; ainda **não validado em jogo**. Se voltar, confira se a opção 2 mostra o `ModpackCoopFix` instalado nos dois PCs. |
 | `broken modid "N&CsNarcotics" … remove "&"` | N&C’s Narcotics | Não | O autor usou `&` no ID. O jogo avisa mas carrega; o checksum passou. Não renomear (quebraria a lista dos dois lados). |
 
 ## Mapa / motor

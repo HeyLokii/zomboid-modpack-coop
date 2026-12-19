@@ -36,6 +36,9 @@ ATUALIZAR PARA UMA VERSAO NOVA (ex.: v1.1.0)
 - v1.1.0: mundo novo "modpack_coop2" -> personagem nova. Para hospedar
   voce tambem, use a opcao 4 (ela cria a config do servidor sem mexer
   em mundo que ja exista).
+- v1.1.1: corrige o monte de erros ao segurar o botao direito (Fancy
+  Handwork). Mesmo mundo, mesma personagem. Extraia o zip, rode 3 e
+  depois 2 (tem que aparecer "Mod local ModpackCoopFix instalado").
 
 Deu erro? Rode 6 (Diagnosticar) e mande o diagnostico_*.txt gerado
 junto com %USERPROFILE%\Zomboid\console.txt para o HeyLoki.

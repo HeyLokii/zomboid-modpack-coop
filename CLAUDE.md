@@ -42,7 +42,9 @@ Contexto para quem (pessoa ou IA) for mexer neste modpack. Documentação de uso
 
 O `Mods=`/`WorkshopItems=` de `host_templates/modpack_coop.ini`, o `MOD_LIST.md` e o `mods\default.txt` que o launcher escreve **têm que bater com o manifesto**. Ao mudar um mod: manifesto → template → MOD_LIST → coleção da Steam (`steam_collection_id`, conta HeyLoki) → CHANGELOG → subir `version`.
 
-`host_templates/` serve **só para mundo novo**. O launcher não sobrescreve a config de um mundo que já existe, porque o `ResetID` do mundo atual é diferente do modelo.
+**Mods locais** (fora da Workshop) têm `"local": "local_mods/<id>"` e `workshop_id` vazio no manifesto. As opções 3/4 os copiam para `Zomboid\mods\<id>`, e o checksum exige que sejam idênticos nos dois PCs. Hoje só existe o `ModpackCoopFix` (v1.1.1), que faz `Core.getKey(nil)` devolver `nil` por causa do bug do Fancy Handwork no 42.23. Não altere arquivos da Workshop; quando precisar de uma correção, faça um mod local assim.
+
+`host_templates/` serve **só para mundo novo**. O launcher não sobrescreve a config de um mundo que já existe, porque o `ResetID` do mundo atual é diferente do modelo. Exceção (v1.1.1): a opção 4 atualiza as linhas `Mods=` e `WorkshopItems=` do `.ini` do mundo para as do modelo.
 
 ## Launcher
 

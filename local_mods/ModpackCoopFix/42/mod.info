@@ -1,0 +1,6 @@
+name=ModpackCoop Fix
+id=ModpackCoopFix
+description=Correcoes locais do ModpackCoop (nao e da Workshop).
+description=- getKey(nil) nao gera erro (bug do Fancy Handwork no PZ 42.23).
+modversion=1.0.0
+versionMin=42.0.0

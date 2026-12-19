@@ -2,6 +2,28 @@
 
 Formato: cada mudança diz **o quê**, **por quê** e **como desfazer**.
 
+## 1.1.1 — 18/12/2026 (correção do erro do Fancy Handwork)
+
+**O quê:** mod novo **local** `ModpackCoopFix`, que não vem da Workshop. Ele fica na pasta `local_mods/ModpackCoopFix` e vem dentro do zip. É o 118º da lista de mods (último em `Mods=`); os itens da Workshop continuam 104 e a coleção da Steam não muda. O mundo continua o `modpack_coop2`, sem personagem nova.
+
+**Por quê:** o Fancy Handwork (3771638611) chama `getCore():getKey(bind.value)` para cada tecla dele, inclusive para a linha de título `[FancyHandwork]`, que não tem valor. No 42.23, `getKey(nil)` dá `NullPointerException` (*keybindID is null*). Isso acontecia a cada tecla ou clique do mouse, nos dois PCs (milhares de erros no log do Lucas, `aFancyHandwork.lua:126`). Como o erro acontece logo na primeira entrada, os atalhos do Fancy (trocar item de mão) também não funcionavam. O `ModpackCoopFix` faz `getKey(nil)` devolver `nil`, sem erro, que é o que o Fancy espera. Ele faz isso envolvendo o método `getKey` da classe `Core` na hora em que o Lua carrega. **Nenhum arquivo da Workshop foi alterado.**
+
+**Launcher:**
+- As opções 3 e 4 copiam os mods locais para `Zomboid\mods\<id>`. Se já existir uma cópia diferente, ela vai antes para `_backups`.
+- A opção 2 confere se o mod local está instalado e igual ao do zip.
+- Com mundo já existente, a opção 4 agora atualiza **só** as linhas `Mods=` e `WorkshopItems=` do `.ini` do mundo para as do modelo; o resto (`ResetID`, regras) não muda. Isso é necessário para o mod novo entrar no servidor do mundo atual.
+
+**Testes:**
+- Feitos: `Nova-Versao -SoConferir` (tudo OK) e as funções novas do launcher numa pasta falsa (instala, faz backup da cópia antiga, mantém o `ResetID`, atualiza a lista).
+- **Não feitos:** nenhum teste em jogo. A correção só vale como resolvida depois de jogarem e o contador de erro não subir ao segurar o botão direito.
+
+**Atualizar:** os dois PCs, com o jogo fechado. O Lucas baixa o zip, extrai por cima e roda 3, depois 2. O host roda a opção 4, depois a 2.
+
+**Como desfazer:**
+- Opção A: tirar `ModpackCoopFix` do manifesto, de `host_templates/modpack_coop.ini` e de `host_templates/client_default_mods.txt`, e rodar 3/4 nos dois PCs.
+- Opção B: voltar para o zip v1.1.0 e rodar 3/4 (a opção 4 devolve a lista antiga ao servidor).
+- A pasta `Zomboid\mods\ModpackCoopFix` pode ficar; fora da lista, ela não carrega.
+
 ## 1.1.0 — 18/12/2026 (configuração final para jogar)
 
 **Mundo novo: `modpack_coop2`.** A hora de início (07:00) e a população inicial só valem na criação do mundo, então o servidor mudou de nome (campo novo `server_name` no manifesto). O mundo antigo `modpack_coop` **não foi apagado nem sobrescrito**. Pela regra do projeto, mundo novo seria versão MAIOR; ficou **1.1.0** a pedido do HeyLoki. Mods: os mesmos 117 / 104 itens (nenhum adicionado ou removido); a coleção da Steam não muda.

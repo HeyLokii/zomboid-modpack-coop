@@ -179,7 +179,11 @@ function Invoke-Verify([switch]$Quiet) {
   $missing = Get-MissingItems $p
   if ($missing.Count) { Write-Bad "Faltam $($missing.Count) itens da Workshop: $($missing -join ', ')"; $problems++ } else { Write-Ok "$($Manifest.workshop_items.Count) itens da Workshop presentes" }
   $ids = Get-InstalledModIds $p
-  $noid = @($Manifest.mods | Where-Object { -not $ids.ContainsKey($_.id) } | ForEach-Object { $_.id })
+  $localIds = @(Get-LocalMods | ForEach-Object { $_.id })
+  foreach ($m in Get-LocalMods) {
+    if (Test-LocalMod $m) { Write-Ok "Mod local $($m.id) instalado e atualizado" } else { Write-Bad "Mod local $($m.id) ausente ou desatualizado: rode a opção 3 (ou 4 no host)"; $problems++ }
+  }
+  $noid = @($Manifest.mods | Where-Object { $localIds -notcontains $_.id -and -not $ids.ContainsKey($_.id) } | ForEach-Object { $_.id })
   if ($noid.Count) { Write-Bad "Mods do manifesto sem mod.info encontrado: $($noid -join ', ')"; $problems++ } else { Write-Ok "$($Manifest.mods.Count) mods encontrados pelo ID" }
   $dt = Join-Path $Zomboid 'mods\default.txt'
   if (Test-Path $dt) {
@@ -214,6 +218,35 @@ function Write-DefaultMods {
   [IO.File]::WriteAllText($dt, ($lines -join "`r`n"), (New-Object Text.UTF8Encoding $false))
   Write-Ok "mods\default.txt escrito com $($Manifest.mods.Count) mods"
 }
+# Mods locais (não são da Workshop): vêm na pasta local_mods do zip e são copiados para Zomboid\mods.
+function Get-LocalMods { @($Manifest.mods | Where-Object { $_.PSObject.Properties.Name -contains 'local' -and $_.local }) }
+function Test-LocalMod($m) {
+  $src = Join-Path $Root $m.local; $dst = Join-Path $Zomboid "mods\$($m.id)"
+  if (-not (Test-Path -LiteralPath $dst)) { return $false }
+  foreach ($f in Get-ChildItem -LiteralPath $src -Recurse -File) {
+    $rel = $f.FullName.Substring($src.Length).TrimStart('\','/')
+    $d = Join-Path $dst $rel
+    if (-not (Test-Path -LiteralPath $d)) { return $false }
+    if ((Get-FileHash -LiteralPath $f.FullName).Hash -ne (Get-FileHash -LiteralPath $d).Hash) { return $false }
+  }
+  return $true
+}
+function Install-LocalMods {
+  foreach ($m in Get-LocalMods) {
+    $src = Join-Path $Root $m.local; $dst = Join-Path $Zomboid "mods\$($m.id)"
+    if (-not (Test-Path -LiteralPath $src)) { Write-Bad "Mod local $($m.id): pasta $src não existe no ModpackCoop"; continue }
+    if (Test-LocalMod $m) { Write-Ok "Mod local $($m.id) já instalado (igual ao do ModpackCoop)"; continue }
+    if (Test-Path -LiteralPath $dst) {
+      $bk = Join-Path $BackupDir "$(Stamp)_modlocal_$($m.id)"
+      New-Item -ItemType Directory -Force -Path $bk | Out-Null
+      Copy-Item -LiteralPath $dst -Destination $bk -Recurse -Force
+      Remove-Item -LiteralPath $dst -Recurse -Force
+    }
+    New-Item -ItemType Directory -Force -Path (Split-Path $dst) | Out-Null
+    Copy-Item -LiteralPath $src -Destination $dst -Recurse -Force
+    Write-Ok "Mod local $($m.id) instalado em $dst"
+  }
+}
 # Corrige conflitos de tecla do Gunworks (ver MOD_CONFIGURATION.md). Só troca se ainda estiver no padrão do mod.
 $KeyFixes = @(
   @{ opt = 'Gunworks|Gunworks_SwitchFirerate'; key = 'Gunworks: Cycle fire mode';       from = 20; to = 65 },  # T -> F7
@@ -245,6 +278,7 @@ function Set-ModKeybinds {
 function Invoke-ConfigurePlayer {
   Write-Title 'Configurar como Jogador'
   Assert-GameClosed
+  Install-LocalMods
   Write-DefaultMods
   Set-ModKeybinds
   Write-Host '  Pronto. Para entrar: Steam > amigo > Entrar no jogo, ou no menu do PZ: Multijogador > IP do host, porta 16261.'
@@ -295,7 +329,19 @@ function Invoke-ConfigureHost {
     $suffix = (Split-Path $t -Leaf).Substring($World.Length)   # .ini, _SandboxVars.lua, ...
     Copy-Item -LiteralPath (Join-Path $Root "host_templates\modpack_coop$suffix") -Destination $t -Force; $copied++
   }
-  if ($worldExists) { Write-Ok "Mundo existente: configuração do servidor mantida ($copied arquivo(s) que faltavam copiados do modelo)" }
+  if ($worldExists) {
+    Write-Ok "Mundo existente: configuração do servidor mantida ($copied arquivo(s) que faltavam copiados do modelo)"
+    # Só a lista de mods acompanha o modelo (atualização de versão); o resto do .ini do mundo não muda.
+    $ini = $targets[0]
+    $tplIni = [IO.File]::ReadAllText((Join-Path $Root 'host_templates\modpack_coop.ini'))
+    $cur = [IO.File]::ReadAllText($ini); $new = $cur
+    foreach ($k in 'Mods','WorkshopItems') {
+      $line = [regex]::Match($tplIni, "(?m)^$k=[^\r\n]*").Value
+      if ($line) { $new = [regex]::Replace($new, "(?m)^$k=[^\r\n]*", $line.Replace('$', '$$')) }
+    }
+    if ($new -ne $cur) { [IO.File]::WriteAllText($ini, $new, (New-Object Text.UTF8Encoding $false)); Write-Ok 'Lista de mods do servidor (Mods= e WorkshopItems=) atualizada para esta versão' }
+    else { Write-Ok 'Lista de mods do servidor já é a desta versão' }
+  }
   else { Write-Ok "Configuração do servidor (mundo novo) copiada para $srv" }
   # memória do servidor: 6 GB com >= 20 GB de RAM (VM do host, 22 GB), 4 GB com >= 16 GB, senão 3 GB
   $ramGB = [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB)
@@ -305,6 +351,7 @@ function Invoke-ConfigureHost {
   $h['servername'] = $World; $h['memory'] = "$mem"
   [IO.File]::WriteAllText($hostIni, (($h.Keys | Sort-Object | ForEach-Object { "$_=$($h[$_])" }) -join "`r`n") + "`r`n", (New-Object Text.UTF8Encoding $false))
   Write-Ok "Lua\host.ini: servername=$World, memória do servidor=$mem MB (RAM do PC: $ramGB GB)"
+  Install-LocalMods
   Write-DefaultMods
   Set-ModKeybinds
   if (Test-Path $wd) { $l = Read-Lock; $g = if ($l) { $l.generation } else { 1 }; Write-Lock $env:COMPUTERNAME $g 'hospedando aqui' ; Show-Lock }

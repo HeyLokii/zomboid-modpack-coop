@@ -119,6 +119,7 @@ mods
     mod = NeatLockpicking,
     mod = CyesPushDoors,
     mod = VanillaOutfitsExpanded,
+    mod = ModpackCoopFix,
 }
 
 maps

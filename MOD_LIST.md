@@ -1,6 +1,6 @@
 # Lista de mods — ModpackCoop v1.0.0
 
-Build do jogo: **42.23.0** · 117 mods ativos em 104 itens da Workshop · ~3.0 GB em disco.
+Build do jogo: **42.23.0** · 118 mods ativos (117 de 104 itens da Workshop + 1 local, o ModpackCoopFix) · ~3.0 GB em disco.
 
 A ordem abaixo é a **ordem de carregamento** (a mesma de `Mods=` no `modpack_coop.ini`). Os 5 primeiros precisam ficar no topo, senão o checksum falha.
 
@@ -127,6 +127,7 @@ Legenda: ☕ = mod com código Java (precisa do ZombieBuddy e da aprovação del
 | 115 | `NeatLockpicking` | [3783535220](https://steamcommunity.com/sharedfiles/filedetails/?id=3783535220) | Neat Lockpicking |  |
 | 116 | `CyesPushDoors` | [3780683663](https://steamcommunity.com/sharedfiles/filedetails/?id=3780683663) | Cye's Push Doors! [SP/MP] |  |
 | 117 | `VanillaOutfitsExpanded` | [3783094058](https://steamcommunity.com/sharedfiles/filedetails/?id=3783094058) | Vanilla Outfits Expanded |  |
+| 118 | `ModpackCoopFix` | local (pasta `local_mods`, vem no zip) | ModpackCoop Fix | ➕ v1.1.1: corrige o erro do Fancy Handwork a cada tecla/clique |
 
 ## Removidos (41) e por quê
 
