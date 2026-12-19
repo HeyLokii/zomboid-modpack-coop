@@ -44,6 +44,8 @@ ATUALIZAR PARA UMA VERSAO NOVA
 - v1.1.1: corrige o monte de erros ao segurar o botao direito (Fancy
   Handwork). Mesmo mundo, mesma personagem. Extraia o zip, rode 3 e
   depois 2 (tem que aparecer "Mod local ModpackCoopFix instalado").
+- v1.1.3: corrige os erros ao bater em zumbi (Proper Ragdolls). Use a
+  opcao A, depois 3 e 2. Mesmo mundo, mesma personagem.
 
 Deu erro? Rode 6 (Diagnosticar) e mande o diagnostico_*.txt gerado
 junto com %USERPROFILE%\Zomboid\console.txt para o HeyLoki.

@@ -2,6 +2,22 @@
 
 Formato: cada mudança diz **o quê**, **por quê** e **como desfazer**.
 
+## 1.1.3 — 19/12/2026 (correção do erro do Proper Ragdolls)
+
+**O quê:**
+- O mod local `ModpackCoopFix` (agora na versão 1.1.0) ganhou o arquivo `ModpackCoopFix_Categories.lua`.
+- O Brutal Handwork recria o `getCategories()` das armas, que não existe mais no B42, mas devolve um *Set* que não tem `get(i)`. O Proper Ragdolls chama `get(i)` nele e dava `Object tried to call nil in weaponClass` a cada golpe corpo a corpo: foram 534 erros em ~2h30 de jogo no log de 18/12.
+- A correção faz esse `getCategories()` devolver uma lista com `size()`, `get(i)` e `contains(nome)`, montada a partir dos nomes das categorias (ex.: `[Axe, Blunt]`).
+- Nenhum arquivo da Workshop foi alterado.
+
+**Efeito no jogo:** o corpo do zumbi volta a cair com a pose do Proper Ragdolls em golpes corpo a corpo, e o contador de erros para de subir. A checagem de "Unarmed" do Fancy Handwork também passa a funcionar.
+
+**Mundo e mods:** a lista de mods é a mesma. O arquivo do `ModpackCoopFix` mudou, então **os dois PCs precisam atualizar** (checksum).
+
+**Testes:** nenhum em jogo; foi revisada só a lógica. Não há interpretador Lua nesta máquina. Ao entrar, o `console.txt` deve mostrar `ModpackCoopFix: getCategories() das armas convertido em lista`, e não deve mais aparecer `weaponClass`.
+
+**Como desfazer:** apague `local_mods\ModpackCoopFix\42\media\lua\client\ModpackCoopFix_Categories.lua` e rode 3 (ou 4) nos dois PCs, ou volte para a v1.1.2.
+
 ## 1.1.2 — 18/12/2026 (atualização automática do modpack)
 
 **O quê:**

@@ -127,7 +127,7 @@ Legenda: ☕ = mod com código Java (precisa do ZombieBuddy e da aprovação del
 | 115 | `NeatLockpicking` | [3783535220](https://steamcommunity.com/sharedfiles/filedetails/?id=3783535220) | Neat Lockpicking |  |
 | 116 | `CyesPushDoors` | [3780683663](https://steamcommunity.com/sharedfiles/filedetails/?id=3780683663) | Cye's Push Doors! [SP/MP] |  |
 | 117 | `VanillaOutfitsExpanded` | [3783094058](https://steamcommunity.com/sharedfiles/filedetails/?id=3783094058) | Vanilla Outfits Expanded |  |
-| 118 | `ModpackCoopFix` | local (pasta `local_mods`, vem no zip) | ModpackCoop Fix | ➕ v1.1.1: corrige o erro do Fancy Handwork a cada tecla/clique |
+| 118 | `ModpackCoopFix` | local (pasta `local_mods`, vem no zip) | ModpackCoop Fix | ➕ v1.1.1: corrige o erro do Fancy Handwork a cada tecla/clique. v1.1.3: corrige o erro do Proper Ragdolls a cada golpe |
 
 ## Removidos (41) e por quê
 

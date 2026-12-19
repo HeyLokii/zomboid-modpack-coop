@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "modpack": "ModpackCoop",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "game_build": "42.23.0",
   "steam_collection_id": "3858263270",
   "server_name": "modpack_coop2",
@@ -1407,7 +1407,7 @@
       "java": false,
       "added": true,
       "local": "local_mods/ModpackCoopFix",
-      "note": "getKey(nil) sem erro: corrige o spam de erro do Fancy Handwork no 42.23"
+      "note": "getKey(nil) sem erro (Fancy Handwork) e getCategories() como lista (Brutal Handwork x Proper Ragdolls) no 42.23"
     }
   ],
   "removed": [
