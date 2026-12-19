@@ -2,6 +2,25 @@
 
 Formato: cada mudança diz **o quê**, **por quê** e **como desfazer**.
 
+## 1.1.2 — 18/12/2026 (atualização automática do modpack)
+
+**O quê:**
+- Opção nova **A) Atualizar o ModpackCoop** no launcher. Ela busca a última Release do GitHub, baixa o `ModpackCoop-vX.Y.Z.zip`, confere se é mesmo do ModpackCoop e da versão anunciada, faz backup da pasta atual em `_backups\<data>_antes_atualizar_v<versão>` e extrai por cima. Ela não mexe em mundos, na pasta do Zomboid nem nos mods; depois é preciso rodar 3 (ou 4) e 2. Num clone do git, ela recusa e manda usar `git pull`.
+- O repositório do GitHub passou a ser **público**: sem acesso, o PC do Lucas não conseguiria baixar. Antes, conferi todo o histórico: nenhuma senha, e-mail, SteamID, IP ou caminho pessoal; os commits usam o e-mail noreply.
+- O menu aceita letra minúscula.
+
+**Por quê:** para não precisar mandar o zip a cada versão.
+
+**Mundo e mods:** nada muda (é a mesma lista da v1.1.1, que já inclui o `ModpackCoopFix`).
+
+**Testes:**
+- Uma cópia da v1.1.0 foi atualizada pela opção A para a v1.1.1 direto do GitHub. Funcionou: backup feito, sem pasta duplicada, arquivos do usuário mantidos.
+- Na segunda execução, a opção avisou "já está na versão mais nova".
+
+**Como desfazer:**
+- Usar o zip da v1.1.1.
+- Para fechar o repositório: GitHub → Settings → Danger Zone → Change visibility. Com o repositório privado, a opção A deixa de funcionar e volta a ser preciso mandar o zip.
+
 ## 1.1.1 — 18/12/2026 (correção do erro do Fancy Handwork)
 
 **O quê:** mod novo **local** `ModpackCoopFix`, que não vem da Workshop. Ele fica na pasta `local_mods/ModpackCoopFix` e vem dentro do zip. É o 118º da lista de mods (último em `Mods=`); os itens da Workshop continuam 104 e a coleção da Steam não muda. O mundo continua o `modpack_coop2`, sem personagem nova.

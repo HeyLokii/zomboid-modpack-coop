@@ -504,8 +504,60 @@ function Invoke-Restore {
   Write-Ok "Restaurado de $src (mundos não são tocados por esta opção)"
 }
 
+# ---------- A. Atualizar o próprio ModpackCoop (Releases do GitHub) ----------
+$UpdateRepo = 'HeyLokii/zomboid-modpack-coop'
+function Invoke-SelfUpdate {
+  Write-Title 'Atualizar o ModpackCoop'
+  if (Test-Path -LiteralPath (Join-Path $Root '.git')) { Write-Warn2 'Esta pasta é um clone do git: use "git pull" em vez desta opção.'; return }
+  [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+  $hdr = @{ 'User-Agent' = 'ModpackCoop-updater' }
+  try { $rel = Invoke-RestMethod -Uri "https://api.github.com/repos/$UpdateRepo/releases/latest" -Headers $hdr -UseBasicParsing }
+  catch { Write-Bad "Não consegui falar com o GitHub: $($_.Exception.Message)"; return }
+  $new = ([string]$rel.tag_name).TrimStart('v')
+  Write-Host "  Instalada: $($Manifest.version)   |   Mais nova no GitHub: $new"
+  $nv = $null
+  if (-not [version]::TryParse($new, [ref]$nv)) { Write-Bad "Versão estranha no GitHub: '$($rel.tag_name)'"; return }
+  if ($nv -le [version]$Manifest.version) { Write-Ok 'Você já está na versão mais nova.'; return }
+  $asset = @($rel.assets | Where-Object { $_.name -eq "ModpackCoop-v$new.zip" }) | Select-Object -First 1
+  if (-not $asset) { Write-Bad "A versão $new não tem o arquivo ModpackCoop-v$new.zip."; return }
+  $url = [string]$asset.browser_download_url
+  if ($url -notlike "https://github.com/$UpdateRepo/releases/download/*") { Write-Bad "Endereço de download inesperado ($url): cancelado."; return }
+  if (Test-GameRunning) { Write-Warn2 'O jogo está aberto. Pode atualizar, mas feche o jogo antes de rodar 3/4 depois.' }
+  if ((Read-Host "  Baixar e instalar a versão $new? (S/N)") -notmatch '^\s*[sS]') { Write-Host '  Cancelado.'; return }
+  $tmp = Join-Path $env:TEMP "ModpackCoop_update_$(Stamp)"
+  New-Item -ItemType Directory -Force -Path $tmp | Out-Null
+  $backedUp = $null
+  try {
+    $zip = Join-Path $tmp "ModpackCoop-v$new.zip"
+    Invoke-WebRequest -Uri $url -OutFile $zip -Headers $hdr -UseBasicParsing
+    Expand-Archive -LiteralPath $zip -DestinationPath (Join-Path $tmp 'x') -Force
+    $src = Join-Path $tmp 'x\ModpackCoop'
+    $mf = Join-Path $src 'manifest\modpack_manifest.json'
+    if (-not (Test-Path -LiteralPath $mf) -or -not (Test-Path -LiteralPath (Join-Path $src 'scripts\ModpackCoop.ps1'))) { throw 'o zip baixado não parece ser do ModpackCoop' }
+    $nm = Get-Content -LiteralPath $mf -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($nm.version -ne $new) { throw "o zip diz versão $($nm.version), esperado $new" }
+    $bk = Join-Path $BackupDir "$(Stamp)_antes_atualizar_v$($Manifest.version)"
+    New-Item -ItemType Directory -Force -Path $bk | Out-Null
+    Get-ChildItem -LiteralPath $Root -Force | Where-Object { $_.Name -notin '_backups','dist' } | Copy-Item -Destination $bk -Recurse -Force
+    $backedUp = $bk
+    Write-Ok "Backup da versão $($Manifest.version) em $bk"
+    Copy-Item -Path (Join-Path $src '*') -Destination $Root -Recurse -Force
+    Write-Ok "ModpackCoop atualizado para a versão $new"
+  } catch {
+    Write-Bad "Falhou: $($_.Exception.Message)"
+    if ($backedUp) { Write-Host "  Se algo ficou pela metade, copie de volta o conteúdo de $backedUp" } else { Write-Host '  Nada foi alterado.' }
+    return
+  } finally { Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue }
+  Write-Host ''
+  Write-Host '  Agora: FECHE esta janela, abra o ModpackCoop.bat de novo e, com o jogo fechado,'
+  Write-Host '  rode 3 (ou 4 se você hospeda) e depois 2. O que mudou está no CHANGELOG.md.'
+  Read-Host '  Enter para fechar' | Out-Null
+  exit 0
+}
+
 # ---------- Menu ----------
 $actions = [ordered]@{
+  'A' = @('Atualizar o ModpackCoop (baixa a versão nova do GitHub)', { Invoke-SelfUpdate })
   '1' = @('Instalar / Atualizar mods (Steam Workshop)', { Invoke-Install })
   '2' = @('Verificar instalação', { Invoke-Verify | Out-Null })
   '3' = @('Configurar como Jogador (vai entrar no jogo do outro)', { Invoke-ConfigurePlayer })
@@ -526,7 +578,7 @@ while ($true) {
   Write-Host ''
   foreach ($k in $actions.Keys) { Write-Host "  $k) $($actions[$k][0])" }
   Write-Host '  0) Sair'
-  $c = Read-Host "`nOpção"
+  $c = ([string](Read-Host "`nOpção")).Trim().ToUpper()
   if ($c -eq '0') { break }
   if (-not $actions.Contains($c)) { continue }
   try { & $actions[$c][1] } catch { Write-Bad $_.Exception.Message }

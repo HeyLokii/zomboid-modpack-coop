@@ -28,10 +28,15 @@ Antes: Steam aberta, Project Zomboid instalado e na versão 42.23.0
    (Shift+Tab > Amigos). Aceite o convite. Pode levar alguns minutos
    para entrar; não feche achando que travou.
 
-ATUALIZAR PARA UMA VERSAO NOVA (ex.: v1.1.0)
-- Baixe o ModpackCoop-vX.Y.Z.zip da pagina de Releases e extraia por cima
-  da pasta antiga (ou "git pull", se voce usa o git).
-- Com o jogo fechado: 1, depois 3, depois 2 (tem que dar "Tudo certo").
+ATUALIZAR PARA UMA VERSAO NOVA
+- A partir da v1.1.2 e so abrir o ModpackCoop.bat e escolher A
+  (Atualizar o ModpackCoop). Ele baixa a versao nova sozinho e guarda
+  a antiga em _backups. Depois feche a janela, abra de novo e, com o
+  jogo fechado, rode 3 e depois 2 (tem que dar "Tudo certo").
+- Se a opcao A nao existir (versao antiga) ou der erro: baixe o
+  ModpackCoop-vX.Y.Z.zip em
+  https://github.com/HeyLokii/zomboid-modpack-coop/releases
+  e extraia por cima da pasta antiga.
 - Os dois PCs precisam estar na MESMA versao do modpack.
 - v1.1.0: mundo novo "modpack_coop2" -> personagem nova. Para hospedar
   voce tambem, use a opcao 4 (ela cria a config do servidor sem mexer

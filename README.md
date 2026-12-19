@@ -113,8 +113,9 @@ Se algo falhar, rode **6) Diagnosticar** no PC de quem teve o problema e guarde 
 
 | # | Função | O que faz | Precisa do jogo fechado |
 |---|---|---|---|
+| A | Atualizar o ModpackCoop | Baixa a versão mais nova da página Releases do GitHub, faz backup da pasta atual em `_backups` e extrai por cima. Depois feche, abra de novo e rode 3 (ou 4) e 2 | não |
 | 1 | Instalar / Atualizar | Abre na Steam a coleção (se faltar item); instala o ZombieBuddy | não |
-| 2 | Verificar | Steam, jogo, 104 itens, 117 mods pelo ID, lista de mods ativa, ZombieBuddy, memória | não |
+| 2 | Verificar | Steam, jogo, 104 itens, mods pelo ID (e o mod local `ModpackCoopFix`), lista de mods ativa, ZombieBuddy, memória | não |
 | 3 | Configurar como Jogador | Escreve `mods\default.txt` com os 117 mods em ordem; corrige teclas do Gunworks | sim |
 | 4 | Configurar como Host | O mesmo do 3, mais a configuração do servidor (mundo novo) e a memória do servidor (6 GB se o PC tem ≥ 20 GB, 4 GB se ≥ 16 GB, senão 3 GB). Só copia o modelo se o mundo ainda não existe; num mundo já criado, a configuração dele é mantida; marca o mundo como hospedado aqui | sim |
 | 5 | Preset gráfico | Desempenho / Equilibrado / Qualidade | sim |
@@ -131,12 +132,12 @@ Toda alteração do launcher faz backup antes, em `_backups\configs_<data>_<tipo
 
 - **Mods:** a Steam atualiza sozinha ao abrir o jogo. Se um mod atualizar só num PC, o checksum falha. Os dois devem abrir a Steam, esperar os downloads terminarem e só então abrir o jogo.
 - **Jogo:** idem. Os dois precisam da mesma versão.
-- **Modpack:** o projeto fica no GitHub (repositório privado `HeyLokii/zomboid-modpack-coop`). Cada versão tem uma tag (`v1.0.0`, `v1.1.0`…) e uma seção no `CHANGELOG.md`.
-  - Com git: `git pull` dentro da pasta `ModpackCoop`.
-  - Sem git: baixe o `ModpackCoop-vX.Y.Z.zip` da página **Releases** do repositório e substitua a pasta. A pasta `_backups` não vem no zip; guarde a sua.
+- **Modpack:** o projeto fica no GitHub, num repositório **público** (desde a v1.1.2): https://github.com/HeyLokii/zomboid-modpack-coop. Cada versão tem uma tag (`v1.0.0`, `v1.1.0`…) e uma seção no `CHANGELOG.md`.
+  - **Jeito fácil (desde a v1.1.2):** `ModpackCoop.bat` → **A) Atualizar o ModpackCoop**. Ele baixa a versão nova sozinho, guarda a antiga em `_backups` e não mexe em mundos nem na pasta do jogo.
+  - Com git: `git pull` dentro da pasta `ModpackCoop` (a opção A recusa rodar num clone do git).
+  - Manual: baixe o `ModpackCoop-vX.Y.Z.zip` da página **Releases** e extraia por cima da pasta. A pasta `_backups` não vem no zip; guarde a sua.
   - Se um mod entrar ou sair, atualize também a coleção da Steam (mesmos itens de `workshop_items` no manifesto).
   - Depois rode 1 → 2 → 3 (ou 4 no host). Os dois PCs precisam estar na **mesma versão** (veja `version` em `manifest/modpack_manifest.json` ou a primeira linha do *Verificar*).
-  - O Lucas precisa ser adicionado como colaborador no GitHub (Settings → Collaborators) para ver o repositório privado.
 
 ## Onde ficam os backups
 

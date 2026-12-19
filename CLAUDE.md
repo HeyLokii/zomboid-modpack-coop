@@ -63,7 +63,7 @@ O `Mods=`/`WorkshopItems=` de `host_templates/modpack_coop.ini`, o `MOD_LIST.md`
 
 ## Versionamento (git)
 
-- Repositório privado: `https://github.com/HeyLokii/zomboid-modpack-coop`, branch `main`, tags `vX.Y.Z` (SemVer).
+- Repositório **público** desde a v1.1.2 (antes era privado): `https://github.com/HeyLokii/zomboid-modpack-coop`, branch `main`, tags `vX.Y.Z` (SemVer).
 - A versão vive em `manifest/modpack_manifest.json` (`version`); o launcher mostra esse número.
 - Regra de número:
   - **MAIOR**: exige mundo novo (troca de build do jogo, mod de mapa, mod que quebra save).
@@ -74,6 +74,8 @@ O `Mods=`/`WorkshopItems=` de `host_templates/modpack_coop.ini`, o `MOD_LIST.md`
   2. `powershell -ExecutionPolicy Bypass -File scripts\Nova-Versao.ps1 -Versao X.Y.Z -Enviar`
   3. O script confere manifesto × modelo do servidor × lista do cliente, `DoLuaChecksum=true`, senhas vazias, BOM e sintaxe dos `.ps1`; sobe a versão no manifesto, commita, cria a tag e envia. `-SoConferir` só confere.
 - **Nunca versionar:** `_backups/`, zips de mundo, saves, `*.db`, logs, `diagnostico_*.txt`, arquivos de mods/jar/dll, senhas. O `.gitignore` cobre isso; confira `git status` antes de commitar.
+- **Atualização automática** (opção A do launcher, `Invoke-SelfUpdate`): lê `releases/latest` da API do GitHub sem login e baixa o asset `ModpackCoop-v<versão>.zip`. Por isso **toda Release precisa ter esse zip** (`git archive --format=zip --prefix=ModpackCoop/`). O launcher confere a versão dentro do zip, faz backup da pasta em `_backups` e copia por cima. Como o repositório é público, nunca commite nada pessoal e audite o zip antes de publicar.
+- Evite mudar o `ModpackCoop.bat`: o cmd lê o `.bat` por posição enquanto ele roda, e a opção A sobrescreve o arquivo durante a execução.
 - `.gitattributes` tem `* -text`: o git não converte finais de linha. Os arquivos ficam byte a byte como foram testados (BOM dos `.ps1` incluído).
 
 ## Rodar e testar o jogo nesta máquina (VM)
